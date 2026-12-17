@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Para docentes | Multipad</title>
-<meta name="description" content="Modo aula de Multipad: ejercicios de HTML, CSS y JavaScript con pruebas automáticas y entregas por Canvas.">
+<meta name="description" content="Modo aula de Multipad: ejercicios con código, imágenes, audio y video, y entregas dentro de Multipad.">
 <meta property="og:title" content="Para docentes | Multipad">
-<meta property="og:description" content="Modo aula de Multipad: ejercicios de HTML, CSS y JavaScript con pruebas automáticas y entregas por Canvas.">
+<meta property="og:description" content="Modo aula de Multipad: ejercicios con código, imágenes, audio y video, y entregas dentro de Multipad.">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
@@ -46,15 +46,7 @@
 <section class="page-head" style="border-top:0">
   <div class="wrap">
     <h1 data-i18n="tch.h1">Multipad para docentes</h1>
-    <p class="lede" data-i18n="tch.lede">Crea un ejercicio de HTML, CSS y JavaScript, compártelo con un enlace y recibe las entregas en Canvas. Las pruebas automáticas le dicen al alumno qué le falta antes de entregar.</p>
-  </div>
-</section>
-<section class="page-body">
-  <div class="wrap">
-    <video class="tch-video" controls preload="metadata" poster="media/modo-aula-poster.jpg" aria-label="Video: el modo aula de principio a fin">
-      <source src="media/multipad-modo-aula-es.mp4" type="video/mp4">
-    </video>
-    <p class="note" data-i18n="tch.video">El recorrido completo en 3 minutos: el docente crea el ejercicio, una alumna lo resuelve y lo entrega, y el docente revisa las entregas.</p>
+    <p class="lede" data-i18n="tch.lede">Crea un ejercicio con tus archivos, compártelo como .mpaula y recibe las entregas en Multipad.</p>
   </div>
 </section>
 <section class="page-body">
@@ -62,26 +54,26 @@
     <div>
       <h2 data-i18n="tch.howTitle">Cómo funciona</h2>
       <ol class="plain">
-        <li data-i18n="tch.s1">Preparas los archivos iniciales en Multipad y escribes las instrucciones.</li>
-        <li data-i18n="tch.s2">Agregas pruebas automáticas y las verificas con tu propia solución.</li>
-        <li data-i18n="tch.s3">Copias el enlace y lo pegas en la tarea de Canvas. El ejercicio viaja dentro del enlace: no hay servidor ni cuentas.</li>
-        <li data-i18n="tch.s4">El alumno resuelve, pulsa Comprobar hasta que todo pase y sube a Canvas el .zip que descarga el botón Entregar.</li>
-        <li data-i18n="tch.s5">Descargas las entregas de Canvas y las abres en Revisar entregas: una fila por alumno, con sus pruebas y su código.</li>
+        <li data-i18n="tch.s1">Escribes el título y las instrucciones en Aula, Crear ejercicio.</li>
+        <li data-i18n="tch.s2">Agregas el código, las imágenes, el audio y el video que el alumno va a usar.</li>
+        <li data-i18n="tch.s3">Descargas el archivo .mpaula y lo compartes, por ejemplo en la tarea de Canvas.</li>
+        <li data-i18n="tch.s4">El alumno lo abre con Archivo, Abrir. Encuentra cada archivo en su sección, trabaja y pulsa Entregar.</li>
+        <li data-i18n="tch.s5">Al entregar, el alumno se queda con una copia en .zip y Multipad se vacía para el siguiente. Tú abres la entrega en Revisar entregas.</li>
       </ol>
       <a class="btn btn-main teacher-link" href="#" style="margin-top:18px" data-i18n="tch.cta">Activar herramientas para docentes</a>
-      <p class="note" data-i18n="tch.ctaNote">Abre Multipad con el menú Aula visible. Tus alumnos no necesitan activar nada: solo abren tu enlace.</p>
+      <p class="note" data-i18n="tch.ctaNote">Abre Multipad con el menú Aula visible. Tus alumnos no necesitan activar nada: solo abren tu archivo.</p>
     </div>
     <div>
-      <h2 data-i18n="tch.testsTitle">Qué revisan las pruebas</h2>
+      <h2 data-i18n="tch.testsTitle">Qué puede llevar un ejercicio</h2>
       <ul class="plain">
-        <li data-i18n="tch.t1">Que exista un elemento, o al menos N, por ejemplo tres elementos li.</li>
-        <li data-i18n="tch.t2">Que un elemento tenga un texto, un estilo CSS o un atributo, como el alt de una imagen.</li>
-        <li data-i18n="tch.t3">Que al hacer clic en un botón aparezca un texto, o que la consola muestre un resultado.</li>
-        <li data-i18n="tch.t4">Que la página no tenga errores de JavaScript.</li>
+        <li data-i18n="tch.t1">Código: HTML, CSS, JavaScript y otros archivos de texto, hasta 500 KB cada uno.</li>
+        <li data-i18n="tch.t2">Imágenes de hasta 15 MB.</li>
+        <li data-i18n="tch.t3">Audio y video de hasta 30 MB por archivo.</li>
+        <li data-i18n="tch.t4">O nada: el alumno empieza desde cero con tus instrucciones.</li>
       </ul>
-      <h2 style="margin-top:40px" data-i18n="tch.examTitle">Pegado bloqueado y modo examen</h2>
-      <p data-i18n="tch.exam">En cada ejercicio el alumno solo puede pegar lo que copie de los archivos del ejercicio, y Multipad registra cómo escribió el código: ves qué porcentaje tecleó y puedes reproducir su trabajo. El modo examen además registra cuándo sale de la ventana. Te da evidencia para conversar con el alumno; no impide del todo hacer trampa.</p>
-      <p class="note" data-i18n="tch.limits">Por ahora las pruebas cubren HTML, CSS y JavaScript. Python, SQL, Power BI y KNIME no se revisan automáticamente.</p>
+      <h2 style="margin-top:40px" data-i18n="tch.examTitle">Modo examen</h2>
+      <p data-i18n="tch.exam">Durante el ejercicio el alumno solo puede pegar lo que copie de los archivos del ejercicio y no puede abrir otros archivos de código. Sí puede crear archivos nuevos. No impide del todo hacer trampa.</p>
+      <p class="note" data-i18n="tch.limits">Las entregas se guardan en el servidor de entregas de Multipad con el nombre y el código que escribe el alumno. Para verlas hace falta la contraseña docente. Cada entrega puede pesar hasta 14.5 MB.</p>
     </div>
   </div>
 </section>
@@ -93,6 +85,6 @@
     <span><a href="#" id="repoLink" hidden data-i18n="code">Código en GitHub</a></span>
   </div>
 </footer>
-<script src="js/site.js?v=13"></script>
+<script src="js/site.js?v=14"></script>
 </body>
 </html>
