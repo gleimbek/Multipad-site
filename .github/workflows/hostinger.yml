@@ -17,6 +17,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Diagnóstico de conexión
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+        run: |
+          if echo "$SFTP_HOST" | grep -qE '^[0-9.]+$'; then echo "SFTP_HOST es una IP"; else echo "SFTP_HOST no es una IP (largo ${#SFTP_HOST})"; fi
+          echo "$SFTP_HOST" | grep -q ' ' && echo "SFTP_HOST tiene espacios" || true
+          for port in 65002 22 21; do timeout 8 bash -c "</dev/tcp/$SFTP_HOST/$port" 2>/dev/null && echo "puerto $port abierto" || echo "puerto $port sin respuesta"; done
+          timeout 15 ssh-keyscan -p 65002 "$SFTP_HOST" 2>&1 | sed 's/'"$SFTP_HOST"'/HOST/g' | cut -c1-60 || true
       - name: Subir por SFTP
         env:
           SFTP_HOST: ${{ secrets.SFTP_HOST }}
