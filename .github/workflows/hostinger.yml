@@ -1,6 +1,6 @@
 # Publica el sitio en Hostinger (multipad.leimbekwebstudio.com) cada vez que cambia main.
-# Solo sube los archivos que cambiaron. No toca /app ni /downloads, que publica el repo de Multipad.
-# Necesita los secretos FTP_SERVER, FTP_USERNAME y FTP_PASSWORD (Settings → Secrets and variables → Actions).
+# Sube por SFTP (todo cifrado). No toca /app ni /downloads, que publica el repo de Multipad.
+# Necesita los secretos SFTP_HOST, SFTP_USERNAME y SFTP_PASSWORD (hPanel → Advanced → SSH Access).
 name: Publicar en Hostinger
 
 on:
@@ -17,18 +17,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          local-dir: ./
-          server-dir: ./
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .github/**
-            README*
-            app/**
-            downloads/**
+      - name: Subir por SFTP
+        env:
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+          SFTP_USERNAME: ${{ secrets.SFTP_USERNAME }}
+          SFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+          DESTINO: domains/multipad.leimbekwebstudio.com/public_html
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          lftp -u "$SFTP_USERNAME","$SFTP_PASSWORD" -p 65002 -e "set sftp:auto-confirm yes; set net:max-retries 3; set net:timeout 30; mirror -R --verbose --parallel=4 --exclude-glob .git* --exclude-glob .github/ --exclude-glob README* ./ $DESTINO/; bye" "sftp://$SFTP_HOST"
