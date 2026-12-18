@@ -1,0 +1,34 @@
+# Publica el sitio en Hostinger (multipad.leimbekwebstudio.com) cada vez que cambia main.
+# Solo sube los archivos que cambiaron. No toca /app ni /downloads, que publica el repo de Multipad.
+# Necesita los secretos FTP_SERVER, FTP_USERNAME y FTP_PASSWORD (Settings → Secrets and variables → Actions).
+name: Publicar en Hostinger
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: hostinger-sitio
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./
+          server-dir: ./
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README*
+            app/**
+            downloads/**

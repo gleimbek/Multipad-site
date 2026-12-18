@@ -1,0 +1,22 @@
+# Multipad en Hostinger: sitio en la raíz, editor en /app, instaladores en /downloads.
+Options -Indexes
+
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+AddType application/manifest+json .webmanifest
+AddType application/vnd.android.package-archive .apk
+AddType application/x-apple-diskimage .dmg
+AddType application/octet-stream .exe .AppImage
+
+<IfModule mod_headers.c>
+  # El service worker y las páginas se revisan siempre: así cada versión nueva llega enseguida.
+  <FilesMatch "^(sw\.js|index\.html|manifest\.webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(exe|dmg|AppImage|apk)$">
+    Header set Content-Disposition "attachment"
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

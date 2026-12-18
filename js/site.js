@@ -1,10 +1,9 @@
-// Configuración del sitio. Cambia estas direcciones cuando estén publicadas.
-const APP_URL = 'https://gleimbek.github.io/Multipad/';
-const REPO_URL = ''; // por ejemplo 'https://github.com/gleimbek/multipad'
+// Configuración del sitio. Todo vive en Hostinger: el sitio en la raíz, el editor en /app
+// y los instaladores en /downloads (los sube GitHub Actions al publicar cada versión).
+const APP_URL = 'https://multipad.leimbekwebstudio.com/app/';
+const REPO_URL = ''; // el código es privado: el enlace "Código en GitHub" queda oculto
 // Instaladores: deja null mientras no exista el archivo; el botón se muestra gris.
-// Con GitHub Releases quedarían así:
-// 'https://github.com/gleimbek/multipad/releases/latest/download/Multipad-Setup.exe'
-const RELEASES = 'https://github.com/gleimbek/Multipad/releases/latest/download/';
+const RELEASES = 'https://multipad.leimbekwebstudio.com/downloads/';
 const DOWNLOADS = {
   windows: RELEASES + 'Multipad-Setup.exe',
   mac: RELEASES + 'Multipad.dmg',
@@ -119,7 +118,7 @@ const EN = {
   'dl.nMac':'On Mac, if it says it cannot be opened, go to System Settings, Privacy & Security, and choose Open Anyway.',
   'dl.nAnd':'On Android, allow installing apps from unknown sources for your browser when it asks.',
   "dl.warnTitle":"If you see a warning when installing",
-  "dl.warnWhy":"Multipad installers do not have a paid digital signature, so Windows, Mac and Android do not recognize them and show a warning the first time. The code is open and every installer is built automatically on GitHub from that code. These are the steps to install it anyway.",
+  "dl.warnWhy":"Multipad installers do not have a paid digital signature, so Windows, Mac and Android do not recognize them and show a warning the first time. Every installer is built automatically from the same code as the web version. These are the steps to install it anyway.",
   "dl.w1a":"Open Multipad-Setup.exe. If \"Windows protected your PC\" appears, do not press Don't run.",
   "dl.w1b":"Click the More info link, below the warning text.",
   "dl.w1c":"A Run anyway button appears. Press it and follow the installer. This only happens the first time.",
@@ -262,7 +261,7 @@ const PT = {
   'dl.nMac':'No Mac, se aparecer que não pode ser aberto, vá em Ajustes do Sistema, Privacidade e Segurança, e escolha Abrir Mesmo Assim.',
   'dl.nAnd':'No Android, permita instalar apps de fontes desconhecidas para o seu navegador quando ele pedir.',
   "dl.warnTitle":"Se aparecer um aviso ao instalar",
-  "dl.warnWhy":"Os instaladores do Multipad não têm uma assinatura digital paga, então Windows, Mac e Android não os reconhecem e mostram um aviso na primeira vez. O código é aberto e cada instalador é gerado automaticamente no GitHub a partir desse código. Estes são os passos para instalar mesmo assim.",
+  "dl.warnWhy":"Os instaladores do Multipad não têm uma assinatura digital paga, então Windows, Mac e Android não os reconhecem e mostram um aviso na primeira vez. Cada instalador é gerado automaticamente a partir do mesmo código da versão web. Estes são os passos para instalar mesmo assim.",
   "dl.w1a":"Abra o Multipad-Setup.exe. Se aparecer \"O Windows protegeu o computador\" (\"Windows protected your PC\"), não aperte Não executar.",
   "dl.w1b":"Clique no link Mais informações (More info), abaixo do texto do aviso.",
   "dl.w1c":"Aparece o botão Executar assim mesmo (Run anyway). Aperte e siga o instalador. Isso só acontece na primeira vez.",
@@ -405,7 +404,7 @@ const FR = {
   'dl.nMac':'Sur Mac, s\'il indique qu\'il ne peut pas être ouvert, allez dans Réglages Système, Confidentialité et sécurité, et choisissez Ouvrir quand même.',
   'dl.nAnd':'Sur Android, autorisez l\'installation d\'applications de sources inconnues pour votre navigateur quand il le demande.',
   "dl.warnTitle":"Si un avertissement apparaît à l'installation",
-  "dl.warnWhy":"Les installeurs de Multipad n'ont pas de signature numérique payante : Windows, Mac et Android ne les reconnaissent pas et affichent un avertissement la première fois. Le code est ouvert et chaque installeur est généré automatiquement sur GitHub à partir de ce code. Voici comment l'installer quand même.",
+  "dl.warnWhy":"Les installeurs de Multipad n'ont pas de signature numérique payante : Windows, Mac et Android ne les reconnaissent pas et affichent un avertissement la première fois. Chaque installeur est généré automatiquement à partir du même code que la version web. Voici comment l'installer quand même.",
   "dl.w1a":"Ouvrez Multipad-Setup.exe. Si \"Windows a protégé votre ordinateur\" (\"Windows protected your PC\") apparaît, n'appuyez pas sur Ne pas exécuter.",
   "dl.w1b":"Cliquez sur le lien Informations complémentaires (More info), sous le texte de l'avertissement.",
   "dl.w1c":"Le bouton Exécuter quand même (Run anyway) apparaît. Appuyez dessus et suivez l'installeur. Cela n'arrive que la première fois.",
@@ -521,26 +520,6 @@ function setLang(l){
   try { localStorage.setItem('mp-site-lang', l); } catch (e) {}
 }
 
-// Mientras se genera un release nuevo, algunos instaladores tardan más que otros (la Mac suele demorar).
-// Por eso cada botón apunta al release más reciente que ya tiene ese archivo; si la consulta a GitHub falla,
-// se quedan los enlaces a releases/latest.
-const FILE_NAMES = { windows: 'Multipad-Setup.exe', mac: 'Multipad.dmg', linux: 'Multipad.AppImage', android: 'Multipad.apk' };
-async function refreshDownloads(){
-  if (!document.querySelector('.dl-link')) return;
-  try {
-    const r = await fetch('https://api.github.com/repos/gleimbek/Multipad/releases?per_page=15', { headers: { Accept: 'application/vnd.github+json' } });
-    if (!r.ok) return;
-    const releases = (await r.json()).filter(x => !x.draft && !x.prerelease);
-    for (const [key, file] of Object.entries(FILE_NAMES)) {
-      for (const rel of releases) {
-        const asset = (rel.assets || []).find(x => x.name === file && x.state === 'uploaded');
-        if (asset) { DOWNLOADS[key] = asset.browser_download_url; break; }
-      }
-    }
-    applyDownloads();
-  } catch (e) {}
-}
-
 function applyDownloads(){
   document.querySelectorAll('.dl-link').forEach(a => {
     const url = DOWNLOADS[a.dataset.file];
@@ -597,4 +576,3 @@ function browserLang(){
   return 'en';
 }
 setLang(saved && (saved === 'es' || DICTS[saved]) ? saved : browserLang());
-refreshDownloads();
