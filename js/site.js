@@ -12,6 +12,40 @@ const DOWNLOADS = {
 };
 
 const EN = {
+  "priv.h1":"Privacy",
+  "priv.lede":"What data Multipad stores and sends, and how to ask for it to be deleted.",
+  "priv.date":"Last updated December 30, 2026.",
+  "foot.privacy":"Privacy",
+  "tch.privLink":"Read how we handle submission data",
+  "priv.whoT":"Who is responsible",
+  "priv.who":"Multipad is a product of Leimbek Web Studio, in Las Vegas, Nevada. For questions about your data, write to this address:",
+  "priv.useT":"Normal use",
+  "priv.use":"You do not need an account. What you write is stored in the browser of that device and is not sent to us.",
+  "priv.runT":"Running code",
+  "priv.run":"When you run a compiled language (Java, C++, C# and others), Multipad sends that code and the input you type to the Judge0 server to run it. HTML, CSS, JavaScript, Python and SQL run on your device.",
+  "priv.cdn":"The first time you run Python or SQL, the editor downloads what it needs from jsDelivr, a public file server, which receives your IP address.",
+  "priv.classT":"Classroom mode",
+  "priv.class":"While the student works, Multipad does not send their name or their submission. The name, the student code and the work are stored in the browser of that device.",
+  "priv.send":"When the student presses Submit, Multipad sends this to its submission server:",
+  "priv.d1":"The name and the student code or ID the student typed",
+  "priv.d2":"The exercise title and identifier",
+  "priv.d3":"The date and time",
+  "priv.d4":"A ZIP file with the work",
+  "priv.copy":"The student also gets a copy of the ZIP on their device.",
+  "priv.recT":"Writing record",
+  "priv.rec":"During an exercise, Multipad notes on the device how the exercise files are written: what is typed, pasted and deleted, and when.",
+  "priv.recNo":"That record is not inside the ZIP and is not sent. Multipad erases it from the device once the submission is sent or when the student leaves the exercise.",
+  "priv.storeT":"Where submissions are stored",
+  "priv.store":"Submissions are stored in Supabase, in a private store that is not publicly listed. They are for the teacher who reviews them. Leimbek Web Studio administers the server.",
+  "priv.delT":"See, correct or delete a submission",
+  "priv.del":"Submissions stay until they are deleted. The student or the teacher can ask to see, correct or delete one: write to this address with the name, the exercise and the date.",
+  "priv.minorT":"Schools and minors",
+  "priv.minor":"Teachers: ask your students to type only what you need to identify them. A student may use a code instead of the full name if the teacher agrees.",
+  "priv.donT":"Donations",
+  "priv.don":"Donations go through PayPal. Multipad does not receive the card number.",
+  "priv.siteT":"This website",
+  "priv.host":"Hostinger hosts the site. The fonts load from Google Fonts, which receives your IP address.",
+  "priv.cookies":"The site uses no advertising or tracking cookies and has no analytics tools. It remembers your chosen language in your browser.",
   "nav.teachers":"Teachers",
   "f10t":"Classroom mode for teachers",
   "f10p":"Build exercises with code, images, audio and video, share them in a single file and review your students' submissions inside Multipad. Turn it on in Settings.",
@@ -155,6 +189,40 @@ const EN = {
 };
 
 const PT = {
+  "priv.h1":"Privacidade",
+  "priv.lede":"Quais dados o Multipad guarda e envia, e como pedir que sejam apagados.",
+  "priv.date":"Última atualização: 30 de dezembro de 2026.",
+  "foot.privacy":"Privacidade",
+  "tch.privLink":"Leia como tratamos os dados das entregas",
+  "priv.whoT":"Quem é o responsável",
+  "priv.who":"O Multipad é um produto da Leimbek Web Studio, em Las Vegas, Nevada. Para perguntas sobre seus dados, escreva para este e-mail:",
+  "priv.useT":"Uso normal",
+  "priv.use":"Você não precisa de conta. O que você escreve fica no navegador desse dispositivo e não é enviado para nós.",
+  "priv.runT":"Executar código",
+  "priv.run":"Quando você executa uma linguagem compilada (Java, C++, C# e outras), o Multipad envia esse código e os dados de entrada que você digita ao servidor Judge0 para executá-lo. HTML, CSS, JavaScript, Python e SQL rodam no seu dispositivo.",
+  "priv.cdn":"Na primeira vez que você executa Python ou SQL, o editor baixa o necessário do jsDelivr, um servidor público de arquivos, que recebe seu endereço IP.",
+  "priv.classT":"Modo sala de aula",
+  "priv.class":"Enquanto o aluno trabalha, o Multipad não envia o nome nem a entrega. O nome, o código de aluno e o trabalho ficam no navegador desse dispositivo.",
+  "priv.send":"Ao apertar Entregar, o Multipad envia isto ao seu servidor de entregas:",
+  "priv.d1":"O nome e o código ou ID de aluno que ele digitou",
+  "priv.d2":"O título e o identificador do exercício",
+  "priv.d3":"A data e a hora",
+  "priv.d4":"Um arquivo ZIP com o trabalho",
+  "priv.copy":"O aluno também recebe uma cópia do ZIP no dispositivo dele.",
+  "priv.recT":"Registro de escrita",
+  "priv.rec":"Durante um exercício, o Multipad anota no dispositivo como os arquivos do exercício são escritos: o que é digitado, colado e apagado, e quando.",
+  "priv.recNo":"Esse registro não vai dentro do ZIP e não é enviado. O Multipad o apaga do dispositivo quando a entrega é enviada ou quando o aluno sai do exercício.",
+  "priv.storeT":"Onde ficam as entregas",
+  "priv.store":"As entregas são guardadas no Supabase, em um armazenamento privado sem listagem pública. São para o professor que as revisa. A Leimbek Web Studio administra o servidor.",
+  "priv.delT":"Ver, corrigir ou apagar uma entrega",
+  "priv.del":"As entregas ficam até serem apagadas. O aluno ou o professor pode pedir para vê-la, corrigi-la ou apagá-la: escreva para este e-mail com o nome, o exercício e a data.",
+  "priv.minorT":"Escolas e menores",
+  "priv.minor":"Professores: peçam aos alunos que digitem só o necessário para identificá-los. Um aluno pode usar um código no lugar do nome completo se o professor concordar.",
+  "priv.donT":"Doações",
+  "priv.don":"As doações passam pelo PayPal. O Multipad não recebe o número do cartão.",
+  "priv.siteT":"Este site",
+  "priv.host":"A Hostinger hospeda o site. As fontes são carregadas do Google Fonts, que recebe seu endereço IP.",
+  "priv.cookies":"O site não usa cookies de publicidade nem de rastreamento e não tem ferramentas de análise de visitas. Ele guarda no seu navegador o idioma que você escolheu.",
   "nav.teachers":"Professores",
   "f10t":"Modo sala de aula para professores",
   "f10p":"Crie exercícios com código, imagens, áudio e vídeo, compartilhe-os em um único arquivo e revise as entregas dos seus alunos dentro do Multipad. Ative em Configurações.",
@@ -298,6 +366,40 @@ const PT = {
 };
 
 const FR = {
+  "priv.h1":"Confidentialité",
+  "priv.lede":"Quelles données Multipad conserve et envoie, et comment demander leur suppression.",
+  "priv.date":"Dernière mise à jour : 30 décembre 2026.",
+  "foot.privacy":"Confidentialité",
+  "tch.privLink":"Lis comment nous traitons les données des rendus",
+  "priv.whoT":"Qui est responsable",
+  "priv.who":"Multipad est un produit de Leimbek Web Studio, à Las Vegas, Nevada. Pour toute question sur tes données, écris à cette adresse :",
+  "priv.useT":"Utilisation normale",
+  "priv.use":"Tu n'as pas besoin de compte. Ce que tu écris reste dans le navigateur de cet appareil et ne nous est pas envoyé.",
+  "priv.runT":"Exécuter du code",
+  "priv.run":"Quand tu exécutes un langage compilé (Java, C++, C# et d'autres), Multipad envoie ce code et les données d'entrée que tu saisis au serveur Judge0 pour l'exécuter. HTML, CSS, JavaScript, Python et SQL s'exécutent sur ton appareil.",
+  "priv.cdn":"La première fois que tu exécutes Python ou SQL, l'éditeur télécharge ce qu'il lui faut depuis jsDelivr, un serveur de fichiers public, qui reçoit ton adresse IP.",
+  "priv.classT":"Mode classe",
+  "priv.class":"Pendant que l'élève travaille, Multipad n'envoie ni son nom ni son devoir. Le nom, le code d'élève et le travail restent dans le navigateur de cet appareil.",
+  "priv.send":"Quand l'élève appuie sur Rendre, Multipad envoie ceci à son serveur de rendus :",
+  "priv.d1":"Le nom et le code ou identifiant d'élève saisis par l'élève",
+  "priv.d2":"Le titre et l'identifiant de l'exercice",
+  "priv.d3":"La date et l'heure",
+  "priv.d4":"Un fichier ZIP avec le travail",
+  "priv.copy":"L'élève reçoit aussi une copie du ZIP sur son appareil.",
+  "priv.recT":"Journal de saisie",
+  "priv.rec":"Pendant un exercice, Multipad note sur l'appareil comment les fichiers de l'exercice sont écrits : ce qui est tapé, collé et effacé, et à quel moment.",
+  "priv.recNo":"Ce journal n'est pas dans le ZIP et n'est pas envoyé. Multipad l'efface de l'appareil une fois le rendu envoyé ou quand l'élève quitte l'exercice.",
+  "priv.storeT":"Où sont conservés les rendus",
+  "priv.store":"Les rendus sont conservés dans Supabase, dans un espace de stockage privé qui n'est pas listé publiquement. Ils sont destinés à l'enseignant qui les corrige. Leimbek Web Studio administre le serveur.",
+  "priv.delT":"Consulter, corriger ou supprimer un rendu",
+  "priv.del":"Les rendus restent jusqu'à leur suppression. L'élève ou l'enseignant peut demander à en consulter, corriger ou supprimer un : écris à cette adresse avec le nom, l'exercice et la date.",
+  "priv.minorT":"Écoles et mineurs",
+  "priv.minor":"Enseignants : demandez à vos élèves de saisir uniquement ce qu'il faut pour les identifier. Un élève peut utiliser un code à la place de son nom complet si l'enseignant est d'accord.",
+  "priv.donT":"Dons",
+  "priv.don":"Les dons passent par PayPal. Multipad ne reçoit pas le numéro de la carte.",
+  "priv.siteT":"Ce site web",
+  "priv.host":"Hostinger héberge le site. Les polices sont chargées depuis Google Fonts, qui reçoit ton adresse IP.",
+  "priv.cookies":"Le site n'utilise pas de cookies publicitaires ni de suivi et n'a pas d'outil de mesure d'audience. Il garde dans ton navigateur la langue que tu as choisie.",
   "nav.teachers":"Enseignants",
   "f10t":"Mode classe pour les enseignants",
   "f10p":"Créez des exercices avec du code, des images, du son et de la vidéo, partagez-les dans un seul fichier et corrigez les rendus de vos élèves dans Multipad. À activer dans les Réglages.",
@@ -494,6 +596,8 @@ function detectOS(){
 const nodes = document.querySelectorAll('[data-i18n]');
 const ES = {}; nodes.forEach(n => { ES[n.dataset.i18n] = n.textContent; });
 const titleEs = document.title;
+const descMeta = document.querySelector('meta[name="description"]');
+const descEs = descMeta ? descMeta.content : '';
 const langBtn = document.getElementById('langBtn');
 const os = detectOS();
 let lang = 'es';
@@ -515,6 +619,8 @@ function setLang(l){
   langBtn.value = l;
   const titles = { en: document.body.dataset.titleEn, pt: document.body.dataset.titlePt, fr: document.body.dataset.titleFr };
   document.title = titles[l] || titleEs;
+  const descs = { en: document.body.dataset.descEn, pt: document.body.dataset.descPt, fr: document.body.dataset.descFr };
+  if (descMeta) descMeta.content = descs[l] || descEs;
   if (code && !edited) { code.value = SAMPLE[l]; render(); }
   applyDownloads();
   try { localStorage.setItem('mp-site-lang', l); } catch (e) {}
