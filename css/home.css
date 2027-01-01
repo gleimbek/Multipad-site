@@ -1,21 +1,22 @@
 /* Portada y capturas del programa. Usa los colores y letras de site.css. */
 .white{background:#fff}
-.hx{padding:64px 0 88px;border-top:0}
-.hx-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:end}
-.hx h1{margin:0;text-wrap:balance}
-.hx .lede{margin-bottom:24px}
+.hx{padding:44px 0 72px;border-top:0}
+.hx-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:48px;align-items:start}
+.hx h1{margin:0 0 18px;font-size:clamp(36px,3.9vw,54px);text-wrap:balance}
+.hx .lede{margin-bottom:22px;font-size:18px}
+.btn[hidden]{display:none}
 .hx .ctas{margin-bottom:14px}
 .btn{justify-content:center;text-align:center}
-.hint{margin:44px 0 14px;font-size:15px;color:var(--ink-2)}
+.hint{margin:18px 0 0;font-size:15px;color:var(--ink-2)}
 h2{text-wrap:balance}
 
 /* Las tres hojas del logo, hechas con tres ventanas reales de Multipad */
-.deck{--dx:22px;--dy:46px;display:grid;padding:calc(var(--dy)*2) calc(var(--dx)*2) 0 0}
+.deck{--dx:14px;--dy:42px;display:grid;padding:calc(var(--dy)*2) calc(var(--dx)*2) 0 0}
 .sheet{grid-area:1/1;margin:0;border-radius:var(--radius-win);overflow:hidden;background:var(--c);border:3px solid var(--c);box-shadow:0 30px 60px -30px rgba(18,26,58,.5);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 .sheet[data-pos="0"]{z-index:3}
 .sheet[data-pos="1"]{z-index:2;transform:translate(var(--dx),calc(var(--dy)*-1))}
 .sheet[data-pos="2"]{z-index:1;transform:translate(calc(var(--dx)*2),calc(var(--dy)*-2))}
-.strip{display:flex;align-items:center;gap:10px;width:100%;height:43px;padding:0 14px;border:0;background:transparent;color:var(--t);font:600 16px var(--body);text-align:left;cursor:pointer}
+.strip{display:flex;align-items:center;gap:10px;width:100%;height:42px;padding:0 14px;border:0;background:transparent;color:var(--t);font:600 16px var(--body);text-align:left;cursor:pointer}
 .strip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sheet:not([data-pos="0"]) .strip:hover span{text-decoration:underline;text-underline-offset:4px}
 .strip:focus-visible{outline:3px solid var(--t);outline-offset:-5px}
@@ -126,7 +127,7 @@ dd:last-child{border:0;margin:2px 0 0;padding:0}
 .more{min-height:24px}
 
 @media (max-width:960px){
-  .hx{padding-top:40px}
+  .hx{padding-top:32px}
   .hx-head,.runner,.langs,.teach,.flip,.faq{grid-template-columns:minmax(0,1fr);gap:28px}
   .split-head{grid-template-columns:minmax(0,1fr)}
   .runner .views{order:-1}
@@ -134,9 +135,8 @@ dd:last-child{border:0;margin:2px 0 0;padding:0}
   .d1{grid-column:1/-1}
 }
 @media (max-width:640px){
-  .deck{--dx:8px;--dy:44px}
+  .deck{--dx:8px}
   .strip{font-size:15px;padding:0 10px}
-  .hint{margin-top:32px}
   .ctas .btn{flex:1 1 100%}
   .pick button{flex:1;padding:12px 6px 10px;font-size:14px}.pick svg{width:44px}
   .ink .panes{grid-template-columns:minmax(0,1fr);grid-template-rows:260px 6px 300px;height:auto}
@@ -173,3 +173,8 @@ a:not(.btn,.brand,.nav a,.amount){color:#1d47b8}
 .tip{margin-left:auto}
 @media (max-width:640px){.tip{display:none}}
 .page-body .wrap>.shot{max-width:900px}
+.hx h1{font-size:clamp(36px,3.5vw,49px)}
+.hx .ctas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.hx .ctas .btn{padding:12px 8px;font-size:15.5px}
+.hx .ctas .app-link{grid-column:1/-1}
+.hx .os-dl{order:-1;grid-column:1/-1}

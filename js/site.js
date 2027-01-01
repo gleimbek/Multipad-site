@@ -602,8 +602,11 @@ function applyDownloads(){
     if (url) { a.href = url; a.removeAttribute('aria-disabled'); }
     else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.textContent = txt('dl.notYet'); }
   });
-  // Portada: el botón nombra el sistema del visitante y lleva a Descargas, donde están los pasos para instalar.
-  if (os && !/CrOS/.test(navigator.userAgent)) document.querySelectorAll('.os-dl').forEach(a => { a.textContent = txt('hm.for.' + os); });
+  // Portada: Windows y Mac se ven siempre; en Linux, Android y iPhone se agrega el botón de ese sistema.
+  if (['linux', 'android', 'ios'].includes(os) && !/CrOS/.test(navigator.userAgent)) {
+    document.querySelectorAll('.os-dl').forEach(a => { a.textContent = txt('hm.for.' + os); a.hidden = false; });
+    document.querySelectorAll('.dl-own').forEach(a => a.classList.replace('btn-main', 'btn-ghost'));
+  }
   const name = document.getElementById('osName');
   if (name && os) name.textContent = OS_NAMES[os][lang];
 }

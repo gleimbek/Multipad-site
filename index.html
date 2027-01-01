@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=10">
-<link rel="stylesheet" href="css/home.css?v=2">
+<link rel="stylesheet" href="css/site.css?v=11">
+<link rel="stylesheet" href="css/home.css?v=3">
 <link rel="canonical" href="https://multipad.leimbekwebstudio.com/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Multipad", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux, Android, iOS", "softwareVersion": "1.9.6", "url": "https://multipad.leimbekwebstudio.com/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Leimbek Web Studio", "url": "https://leimbekwebstudio.com/"}}</script>
 </head>
@@ -51,32 +51,34 @@
 </header>
 <main id="main">
 <section class="hx">
-  <div class="wrap">
-    <div class="hx-head">
+  <div class="wrap hx-head">
+    <div>
       <h1 data-i18n="hm.h1">Several windows of code at once, on any device</h1>
-      <div>
-        <p class="lede" data-i18n="hm.lede">Multipad is a free code editor. Split each window into up to four panes, open another on your second monitor, and run HTML, JavaScript, Python and SQL without leaving it.</p>
-        <div class="ctas">
-          <a class="btn btn-main os-dl" href="descargar.html" data-i18n="home.dl">Download Multipad</a>
-          <a class="btn btn-ghost app-link" href="https://multipad.leimbekwebstudio.com/app/" data-i18n="home.open" rel="noopener">Use it in the browser</a>
-        </div>
-        <p class="fine" data-i18n="home.fine">Version 1.9.6. Free, no account needed, in English, Spanish, Portuguese or French.</p>
+      <p class="lede" data-i18n="hm.lede">Multipad is a free code editor. Split each window into up to four panes, open another on your second monitor, and run HTML, JavaScript, Python and SQL without leaving it.</p>
+      <div class="ctas">
+        <a class="btn btn-main dl-own" href="descargar.html#installers" data-i18n="hm.for.windows">Download for Windows</a>
+        <a class="btn btn-main dl-own" href="descargar.html#installers" data-i18n="hm.for.mac">Download for Mac</a>
+        <a class="btn btn-main os-dl" href="descargar.html#installers" hidden></a>
+        <a class="btn btn-ghost app-link" href="https://multipad.leimbekwebstudio.com/app/" data-i18n="home.open" rel="noopener">Use it in the browser</a>
       </div>
+      <p class="fine" data-i18n="home.fine">Version 1.9.6. Free, no account needed, in English, Spanish, Portuguese or French.</p>
     </div>
-    <p class="hint" data-i18n="hm.hint">These are three Multipad windows. Click one to bring it to the front.</p>
-    <div class="deck" id="deck">
-      <figure class="sheet" data-pos="2" style="--c:#ffb020;--t:#121a3a">
-        <button type="button" class="strip" aria-pressed="false"><span data-i18n="hm.w3">SQL with result tables</span></button>
-        <button type="button" class="zoom" data-full="img/sql.webp"><img src="img/sql-sm.webp" srcset="img/sql-sm.webp 900w, img/sql.webp 1800w" sizes="(max-width:1228px) 94vw, 1130px" width="1200" height="750" data-i18n-alt="alt.sql" alt="SQL query about books in Multipad, with two result tables in the panel next to the code" decoding="async"></button>
-      </figure>
-      <figure class="sheet" data-pos="1" style="--c:#6a3cf5;--t:#fff">
-        <button type="button" class="strip" aria-pressed="false"><span data-i18n="hm.w2">Python with console</span></button>
-        <button type="button" class="zoom" data-full="img/python.webp"><img src="img/python-sm.webp" srcset="img/python-sm.webp 900w, img/python.webp 1800w" sizes="(max-width:1228px) 94vw, 1130px" width="1200" height="750" data-i18n-alt="alt.py" alt="Python program in Multipad that averages student grades, with the resulting table in the console" decoding="async"></button>
-      </figure>
-      <figure class="sheet" data-pos="0" style="--c:#1f5bef;--t:#fff">
-        <button type="button" class="strip" aria-pressed="true"><span data-i18n="hm.w1">Web page with live preview</span></button>
-        <button type="button" class="zoom" data-full="img/web.webp"><img src="img/web-sm.webp" srcset="img/web-sm.webp 900w, img/web.webp 1800w" sizes="(max-width:1228px) 94vw, 1130px" width="1200" height="750" data-i18n-alt="alt.web" alt="Multipad with the HTML of a focus timer on the left and its live preview and console on the right" fetchpriority="high" decoding="async"></button>
-      </figure>
+    <div>
+      <div class="deck" id="deck">
+        <figure class="sheet" data-pos="2" style="--c:#ffb020;--t:#121a3a">
+          <button type="button" class="strip" aria-pressed="false"><span data-i18n="hm.w3">SQL with result tables</span></button>
+          <button type="button" class="zoom" data-full="img/sql.webp"><img src="img/sql-sm.webp" srcset="img/sql-sm.webp 900w, img/sql.webp 1800w" sizes="(max-width:960px) 94vw, 690px" width="1200" height="750" data-i18n-alt="alt.sql" alt="SQL query about books in Multipad, with two result tables in the panel next to the code" decoding="async"></button>
+        </figure>
+        <figure class="sheet" data-pos="1" style="--c:#6a3cf5;--t:#fff">
+          <button type="button" class="strip" aria-pressed="false"><span data-i18n="hm.w2">Python with console</span></button>
+          <button type="button" class="zoom" data-full="img/python.webp"><img src="img/python-sm.webp" srcset="img/python-sm.webp 900w, img/python.webp 1800w" sizes="(max-width:960px) 94vw, 690px" width="1200" height="750" data-i18n-alt="alt.py" alt="Python program in Multipad that averages student grades, with the resulting table in the console" decoding="async"></button>
+        </figure>
+        <figure class="sheet" data-pos="0" style="--c:#1f5bef;--t:#fff">
+          <button type="button" class="strip" aria-pressed="true"><span data-i18n="hm.w1">Web page with live preview</span></button>
+          <button type="button" class="zoom" data-full="img/web.webp"><img src="img/web-sm.webp" srcset="img/web-sm.webp 900w, img/web.webp 1800w" sizes="(max-width:960px) 94vw, 690px" width="1200" height="750" data-i18n-alt="alt.web" alt="Multipad with the HTML of a focus timer on the left and its live preview and console on the right" fetchpriority="high" decoding="async"></button>
+        </figure>
+      </div>
+      <p class="hint" data-i18n="hm.hint">These are three Multipad windows. Click one to bring it to the front.</p>
     </div>
   </div>
 </section>
@@ -240,9 +242,9 @@
     <span><a href="privacidad.html" data-i18n="foot.privacy">Privacy</a> <a href="#" id="repoLink" hidden data-i18n="code">Code on GitHub</a></span>
   </div>
 </footer>
-<script src="js/home-i18n.js?v=2"></script>
-<script src="js/es.js?v=2"></script>
-<script src="js/site.js?v=23"></script>
-<script src="js/home.js?v=2"></script>
+<script src="js/home-i18n.js?v=3"></script>
+<script src="js/es.js?v=3"></script>
+<script src="js/site.js?v=24"></script>
+<script src="js/home.js?v=3"></script>
 </body>
 </html>
