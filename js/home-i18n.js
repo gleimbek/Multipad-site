@@ -2,6 +2,7 @@
 // "alt.*" describe las capturas para lectores de pantalla.
 window.MP_HOME = {
   en: {
+    'g.title':'Guides in PDF', 'g.intro':'Step-by-step manuals with pictures. Each one is available in English, Spanish, Portuguese and French.', 'g.i':'Installing Multipad', 'g.ip':'For Windows and Mac: from Chrome or with the installer.', 'g.s':'Using Multipad', 'g.sp':'For students: open the exercise, work on it and submit it.', 'g.t':'Teaching with Multipad', 'g.tp':'For teachers: create exercises, share them and review submissions.', 'g.get':'Download PDF', 'g.other':'All languages', 'g.see':'See the guides',
     'hm.esc':'Press Esc, then Tab, to leave the code', 'nav.aria':'Main menu', 'lang.aria':'Language',
     'hm.h1':'Several windows of code at once, on any device',
     'hm.lede':'Multipad is a free code editor. Split each window into up to four panes, open another on your second monitor, and run HTML, JavaScript, Python and SQL without leaving it.',
@@ -40,6 +41,7 @@ window.MP_HOME = {
     'alt.keys':'Keyboard shortcuts window in Multipad', 'alt.langs':'Language menu open in Multipad, with a check mark on HTML'
   },
   es: {
+    'g.title':'Manuales en PDF', 'g.intro':'Guías paso a paso con imágenes. Cada una está en español, inglés, portugués y francés.', 'g.i':'Instalar Multipad', 'g.ip':'Para Windows y Mac: desde Chrome o con el instalador.', 'g.s':'Usar Multipad', 'g.sp':'Para alumnos: abrir el ejercicio, trabajar en él y entregarlo.', 'g.t':'Enseñar con Multipad', 'g.tp':'Para docentes: crear ejercicios, compartirlos y revisar las entregas.', 'g.get':'Descargar PDF', 'g.other':'Todos los idiomas', 'g.see':'Ver los manuales',
     'hm.esc':'Pulsa Esc y luego Tab para salir del código', 'nav.aria':'Menú principal', 'lang.aria':'Idioma',
     'hm.h1':'Varias ventanas de código a la vez, en cualquier dispositivo',
     'hm.lede':'Multipad es un editor de código gratuito. Divide cada ventana hasta en cuatro paneles, abre otra en tu segundo monitor y ejecuta HTML, JavaScript, Python y SQL sin salir del editor.',
@@ -78,6 +80,7 @@ window.MP_HOME = {
     'alt.keys':'Ventana de atajos de teclado de Multipad', 'alt.langs':'Menú Lenguaje abierto en Multipad, con una marca en HTML'
   },
   pt: {
+    'g.title':'Manuais em PDF', 'g.intro':'Guias passo a passo com imagens. Cada um está em português, inglês, espanhol e francês.', 'g.i':'Instalar o Multipad', 'g.ip':'Para Windows e Mac: pelo Chrome ou com o instalador.', 'g.s':'Usar o Multipad', 'g.sp':'Para alunos: abrir o exercício, trabalhar nele e entregar.', 'g.t':'Ensinar com o Multipad', 'g.tp':'Para professores: criar exercícios, compartilhar e revisar as entregas.', 'g.get':'Baixar PDF', 'g.other':'Todos os idiomas', 'g.see':'Ver os manuais',
     'hm.esc':'Aperte Esc e depois Tab para sair do código', 'nav.aria':'Menu principal', 'lang.aria':'Idioma',
     'hm.h1':'Várias janelas de código ao mesmo tempo, em qualquer aparelho',
     'hm.lede':'O Multipad é um editor de código gratuito. Divida cada janela em até quatro painéis, abra outra no segundo monitor e execute HTML, JavaScript, Python e SQL sem sair do editor.',
@@ -116,6 +119,7 @@ window.MP_HOME = {
     'alt.keys':'Janela de atalhos de teclado do Multipad', 'alt.langs':'Menu de linguagens aberto no Multipad, com uma marca em HTML'
   },
   fr: {
+    'g.title':'Guides en PDF', 'g.intro':'Des guides pas à pas avec des images. Chacun existe en français, anglais, espagnol et portugais.', 'g.i':'Installer Multipad', 'g.ip':'Pour Windows et Mac : depuis Chrome ou avec l\'installateur.', 'g.s':'Utiliser Multipad', 'g.sp':'Pour les élèves : ouvrir l\'exercice, le faire et le rendre.', 'g.t':'Enseigner avec Multipad', 'g.tp':'Pour les enseignants : créer des exercices, les partager et corriger les rendus.', 'g.get':'Télécharger le PDF', 'g.other':'Toutes les langues', 'g.see':'Voir les guides',
     'hm.esc':'Appuyez sur Échap puis Tab pour quitter le code', 'nav.aria':'Menu principal', 'lang.aria':'Langue',
     'hm.h1':'Plusieurs fenêtres de code à la fois, sur tous vos appareils',
     'hm.lede':'Multipad est un éditeur de code gratuit. Divisez chaque fenêtre en quatre volets maximum, ouvrez-en une autre sur votre deuxième écran et exécutez HTML, JavaScript, Python et SQL sans quitter l\'éditeur.',

@@ -560,6 +560,9 @@ const OS_NAMES = {
   ios:{es:'Estás en iPhone o iPad', en:'You are on iPhone or iPad', pt:'Você está no iPhone ou iPad', fr:'Vous êtes sur iPhone ou iPad'},
 };
 
+// Manuales en PDF: instalación, alumno, docente.
+const GUIDES = {"en": ["Multipad-Installation-Guide-EN", "Multipad-Student-Guide-EN", "Multipad-Teacher-Guide-EN"], "es": ["Multipad-Guia-de-instalacion-ES", "Multipad-Guia-del-alumno-ES", "Multipad-Guia-del-docente-ES"], "pt": ["Multipad-Guia-de-instalacao-PT", "Multipad-Guia-do-aluno-PT", "Multipad-Guia-do-professor-PT"], "fr": ["Multipad-Guide-installation-FR", "Multipad-Guide-eleve-FR", "Multipad-Guide-enseignant-FR"]};
+
 function detectOS(){
   const ua = navigator.userAgent;
   if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return 'ios';
@@ -602,6 +605,9 @@ function applyDownloads(){
     if (url) { a.href = url; a.removeAttribute('aria-disabled'); }
     else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.textContent = txt('dl.notYet'); }
   });
+  // Manuales: el botón y la portada siguen el idioma elegido.
+  document.querySelectorAll('.guide-link').forEach(a => { a.href = 'guides/' + GUIDES[lang][a.dataset.guide] + '.pdf'; });
+  document.querySelectorAll('[data-cover]').forEach(i => { i.src = 'guides/cover-' + i.dataset.cover + '-' + lang + '.webp'; });
   // Portada: Windows y Mac se ven siempre; en Linux, Android y iPhone se agrega el botón de ese sistema.
   if (['linux', 'android', 'ios'].includes(os) && !/CrOS/.test(navigator.userAgent)) {
     document.querySelectorAll('.os-dl').forEach(a => { a.textContent = txt('hm.for.' + os); a.hidden = false; });
