@@ -50,7 +50,9 @@ const EN = {
   "f10t":"Classroom mode for teachers",
   "f10p":"Build exercises with code, images, audio and video, share them in a single file and review your students' submissions inside Multipad. Turn it on in Settings.",
   "f10l":"See classroom mode",
-  "n13d":"Version 1.9.5, December 2026",
+  "n14d":"Version 1.9.6, December 2026",
+   "n14p":"Software update. No new features.",
+   "n13d":"Version 1.9.5, December 2026",
   "n13p":"In the Run view, links to a section of the same page (#section) now scroll to it. All of Classroom, including the register.txt file, follows the editor language.",
   "n12d":"Version 1.9.4, December 2026",
   "n12p":"Images and tables that the teacher pastes into the instructions now reach the student inside the exercise. Students can enlarge the instructions panel.",
@@ -102,7 +104,7 @@ const EN = {
 
   'home.h1':'Write code in several windows at once, on any device',
   'home.lede':'Multipad is a free code editor in the spirit of Notepad++. Split each window into up to four panes, open another window on your second monitor, and run HTML, JavaScript, Python and SQL without leaving the editor.',
-  'home.dl':'Download Multipad', 'home.open':'Use it in the browser', 'home.fine':'Version 1.9.5. Free, no account needed, in English, Spanish, Portuguese or French.',
+  'home.dl':'Download Multipad', 'home.open':'Use it in the browser', 'home.fine':'Version 1.9.6. Free, no account needed, in English, Spanish, Portuguese or French.',
   'home.whyTitle':'What makes Multipad different', 'home.whyIntro':'The idea comes from Notepad++, built for people who work across more than one screen or switch devices during the day.',
   'home.h1t':'Panes and windows', 'home.h1p':'Up to four panes per window and one window on each monitor. Drag tabs from one window to another.', 'home.h1l':'See all features',
   'home.h2t':'Run your code', 'home.h2p':'HTML, JavaScript, Python and SQL run in your browser. Java, C++ and other compiled languages run on a Judge0 server.', 'home.h2l':'See the languages',
@@ -111,7 +113,7 @@ const EN = {
   'demo.win1':'Window 1', 'demo.win2':'Window 2, right monitor', 'demo.win3':'Window 3', 'demo.run':'Run', 'demo.live':'Live', 'demo.preview':'Preview', 'demo.panes2':'2 panes', 'demo.codeLabel':'Demo HTML code',
   'demo.note':'Edit the code: the preview changes as you type. This is how the run panel works in the app.',
 
-  'feat.h1':'Features', 'feat.lede':'Everything Multipad does in version 1.9.5.',
+  'feat.h1':'Features', 'feat.lede':'Everything Multipad does in version 1.9.6.',
   'f1t':'Up to four panes per window', 'f1p':'Put two or four files side by side or stacked. Drag the dividers to size them (double-click evens them out), or clone a tab to see the same file in two places.',
   'f2t':'One window on each monitor', 'f2p':'"New window on another screen" opens Multipad straight on your second monitor (desktop Chrome and Edge). Each window remembers its tabs and panes, and you can name it, for example "Left monitor".',
   'f3t':'Tabs that travel between windows', 'f3p':'Drag a tab to another window or use "Send to another window…". If the same file is open in two windows, what you type in one shows up in the other. Close a window by mistake and get it back with Reopen closed window.',
@@ -227,7 +229,9 @@ const PT = {
   "f10t":"Modo sala de aula para professores",
   "f10p":"Crie exercícios com código, imagens, áudio e vídeo, compartilhe-os em um único arquivo e revise as entregas dos seus alunos dentro do Multipad. Ative em Configurações.",
   "f10l":"Ver o modo sala de aula",
-  "n13d":"Versão 1.9.5, dezembro de 2026",
+  "n14d":"Versão 1.9.6, dezembro de 2026",
+   "n14p":"Atualização de software. Sem recursos novos.",
+   "n13d":"Versão 1.9.5, dezembro de 2026",
   "n13p":"Na visualização Executar, os links para uma seção da mesma página (#secao) descem até ela. Toda a Sala de aula, incluindo o arquivo register.txt, segue o idioma do editor.",
   "n12d":"Versão 1.9.4, dezembro de 2026",
   "n12p":"As imagens e tabelas que o docente cola nas instruções agora chegam ao aluno dentro do exercício. O aluno pode ampliar o painel de instruções.",
@@ -279,7 +283,7 @@ const PT = {
 
   'home.h1':'Escreva código em várias janelas ao mesmo tempo, em qualquer dispositivo',
   'home.lede':'O Multipad é um editor de código gratuito no estilo do Notepad++. Divida cada janela em até quatro painéis, abra outra janela no seu segundo monitor e execute HTML, JavaScript, Python e SQL sem sair do editor.',
-  'home.dl':'Baixar o Multipad', 'home.open':'Usar no navegador', 'home.fine':'Versão 1.9.5. Grátis, sem criar conta, em português, espanhol, inglês ou francês.',
+  'home.dl':'Baixar o Multipad', 'home.open':'Usar no navegador', 'home.fine':'Versão 1.9.6. Grátis, sem criar conta, em português, espanhol, inglês ou francês.',
   'home.whyTitle':'O que o Multipad tem de diferente', 'home.whyIntro':'A ideia vem do Notepad++, pensada para quem trabalha com mais de uma tela ou troca de dispositivo durante o dia.',
   'home.h1t':'Painéis e janelas', 'home.h1p':'Até quatro painéis por janela e uma janela em cada monitor. Arraste abas de uma janela para outra.', 'home.h1l':'Ver todos os recursos',
   'home.h2t':'Execute seu código', 'home.h2p':'HTML, JavaScript, Python e SQL rodam no seu navegador. Java, C++ e outras linguagens compiladas rodam em um servidor Judge0.', 'home.h2l':'Ver as linguagens',
@@ -288,7 +292,7 @@ const PT = {
   'demo.win1':'Janela 1', 'demo.win2':'Janela 2, monitor direito', 'demo.win3':'Janela 3', 'demo.run':'Executar', 'demo.live':'Ao vivo', 'demo.preview':'Pré-visualização', 'demo.panes2':'2 painéis', 'demo.codeLabel':'Código HTML de exemplo',
   'demo.note':'Edite o código: a pré-visualização muda enquanto você digita. É assim que funciona o painel de execução no app.',
 
-  'feat.h1':'Recursos', 'feat.lede':'Tudo o que o Multipad faz na versão 1.9.5.',
+  'feat.h1':'Recursos', 'feat.lede':'Tudo o que o Multipad faz na versão 1.9.6.',
   'f1t':'Até quatro painéis por janela', 'f1p':'Coloque dois ou quatro arquivos lado a lado ou empilhados. Arraste os divisores para ajustar o tamanho (clique duplo iguala), ou clone uma aba para ver o mesmo arquivo em dois lugares.',
   'f2t':'Uma janela em cada monitor', 'f2p':'"Nova janela em outra tela" abre o Multipad direto no seu segundo monitor (Chrome e Edge no computador). Cada janela lembra suas abas e painéis, e você pode dar um nome a ela, por exemplo "Monitor esquerdo".',
   'f3t':'Abas que viajam entre janelas', 'f3p':'Arraste uma aba para outra janela ou use "Enviar para outra janela…". Se o mesmo arquivo está aberto em duas janelas, o que você digita em uma aparece na outra. Fechou uma janela sem querer? Recupere-a com Reabrir janela fechada.',
@@ -404,7 +408,9 @@ const FR = {
   "f10t":"Mode classe pour les enseignants",
   "f10p":"Créez des exercices avec du code, des images, du son et de la vidéo, partagez-les dans un seul fichier et corrigez les rendus de vos élèves dans Multipad. À activer dans les Réglages.",
   "f10l":"Voir le mode classe",
-  "n13d":"Version 1.9.5, décembre 2026",
+  "n14d":"Version 1.9.6, décembre 2026",
+   "n14p":"Mise à jour logicielle. Aucune nouvelle fonctionnalité.",
+   "n13d":"Version 1.9.5, décembre 2026",
   "n13p":"Dans l'aperçu Exécuter, les liens vers une section de la même page (#section) y descendent. Toute la Classe, y compris le fichier register.txt, suit la langue de l'éditeur.",
   "n12d":"Version 1.9.4, décembre 2026",
   "n12p":"Les images et tableaux que l'enseignant colle dans les consignes arrivent désormais à l'élève dans l'exercice. L'élève peut agrandir le panneau des consignes.",
@@ -456,7 +462,7 @@ const FR = {
 
   'home.h1':'Écrivez du code dans plusieurs fenêtres à la fois, sur n\'importe quel appareil',
   'home.lede':'Multipad est un éditeur de code gratuit dans l\'esprit de Notepad++. Divisez chaque fenêtre en quatre volets maximum, ouvrez une autre fenêtre sur votre deuxième écran et exécutez HTML, JavaScript, Python et SQL sans quitter l\'éditeur.',
-  'home.dl':'Télécharger Multipad', 'home.open':'L\'utiliser dans le navigateur', 'home.fine':'Version 1.9.5. Gratuit, sans compte, en français, espagnol, anglais ou portugais.',
+  'home.dl':'Télécharger Multipad', 'home.open':'L\'utiliser dans le navigateur', 'home.fine':'Version 1.9.6. Gratuit, sans compte, en français, espagnol, anglais ou portugais.',
   'home.whyTitle':'Ce qui distingue Multipad', 'home.whyIntro':'L\'idée vient de Notepad++, pensée pour les personnes qui travaillent sur plusieurs écrans ou changent d\'appareil dans la journée.',
   'home.h1t':'Volets et fenêtres', 'home.h1p':'Jusqu\'à quatre volets par fenêtre et une fenêtre par écran. Faites glisser les onglets d\'une fenêtre à l\'autre.', 'home.h1l':'Voir toutes les fonctionnalités',
   'home.h2t':'Exécutez votre code', 'home.h2p':'HTML, JavaScript, Python et SQL s\'exécutent dans votre navigateur. Java, C++ et les autres langages compilés s\'exécutent sur un serveur Judge0.', 'home.h2l':'Voir les langages',
@@ -465,7 +471,7 @@ const FR = {
   'demo.win1':'Fenêtre 1', 'demo.win2':'Fenêtre 2, écran de droite', 'demo.win3':'Fenêtre 3', 'demo.run':'Exécuter', 'demo.live':'En direct', 'demo.preview':'Aperçu', 'demo.panes2':'2 volets', 'demo.codeLabel':'Code HTML de démonstration',
   'demo.note':'Modifiez le code : l\'aperçu change pendant la saisie. C\'est ainsi que fonctionne le panneau d\'exécution dans l\'application.',
 
-  'feat.h1':'Fonctionnalités', 'feat.lede':'Tout ce que fait Multipad dans la version 1.9.5.',
+  'feat.h1':'Fonctionnalités', 'feat.lede':'Tout ce que fait Multipad dans la version 1.9.6.',
   'f1t':'Jusqu\'à quatre volets par fenêtre', 'f1p':'Placez deux ou quatre fichiers côte à côte ou empilés. Faites glisser les séparateurs pour régler la taille (un double-clic les égalise), ou clonez un onglet pour voir le même fichier à deux endroits.',
   'f2t':'Une fenêtre par écran', 'f2p':'"Nouvelle fenêtre sur un autre écran" ouvre Multipad directement sur votre deuxième écran (Chrome et Edge sur ordinateur). Chaque fenêtre garde ses onglets et ses volets, et vous pouvez lui donner un nom, par exemple "Écran de gauche".',
   'f3t':'Des onglets qui voyagent entre les fenêtres', 'f3p':'Faites glisser un onglet vers une autre fenêtre ou utilisez "Envoyer vers une autre fenêtre…". Si le même fichier est ouvert dans deux fenêtres, ce que vous tapez dans l\'une apparaît dans l\'autre. Une fenêtre fermée par erreur se récupère avec Rouvrir une fenêtre fermée.',
@@ -542,7 +548,9 @@ const FR = {
   'q6':'Est-ce que ça marche hors ligne ?', 'a6':'Oui, une fois installé. Python et SQL ont besoin d\'Internet la première fois, et les langages compilés toujours, car ils s\'exécutent sur Judge0.'
 };
 
-const DICTS = { en: EN, pt: PT, fr: FR };
+// El inglés es el idioma principal; el español está en js/es.js y las capturas y la portada en js/home-i18n.js.
+const HOME = window.MP_HOME || {};
+const DICTS = { en: { ...EN, ...HOME.en }, es: { ...window.MP_ES, ...HOME.es }, pt: { ...PT, ...HOME.pt }, fr: { ...FR, ...HOME.fr } };
 
 const OS_NAMES = {
   windows:{es:'Estás en Windows', en:'You are on Windows', pt:'Você está no Windows', fr:'Vous êtes sur Windows'},
@@ -550,37 +558,6 @@ const OS_NAMES = {
   linux:{es:'Estás en Linux', en:'You are on Linux', pt:'Você está no Linux', fr:'Vous êtes sur Linux'},
   android:{es:'Estás en Android', en:'You are on Android', pt:'Você está no Android', fr:'Vous êtes sur Android'},
   ios:{es:'Estás en iPhone o iPad', en:'You are on iPhone or iPad', pt:'Você está no iPhone ou iPad', fr:'Vous êtes sur iPhone ou iPad'},
-};
-
-const SAMPLE = {
-  es:`<h1>Hola, Multipad</h1>
-<p>Cambia este texto y mira el resultado.</p>
-
-<style>
-  body { font-family: sans-serif; padding: 16px; }
-  h1 { color: #2f6bff; }
-</style>`,
-  en:`<h1>Hello, Multipad</h1>
-<p>Change this text and watch the result.</p>
-
-<style>
-  body { font-family: sans-serif; padding: 16px; }
-  h1 { color: #2f6bff; }
-</style>`,
-  pt:`<h1>Olá, Multipad</h1>
-<p>Mude este texto e veja o resultado.</p>
-
-<style>
-  body { font-family: sans-serif; padding: 16px; }
-  h1 { color: #2f6bff; }
-</style>`,
-  fr:`<h1>Bonjour, Multipad</h1>
-<p>Modifiez ce texte et regardez le résultat.</p>
-
-<style>
-  body { font-family: sans-serif; padding: 16px; }
-  h1 { color: #2f6bff; }
-</style>`
 };
 
 function detectOS(){
@@ -594,19 +571,13 @@ function detectOS(){
 }
 
 const nodes = document.querySelectorAll('[data-i18n]');
-const ES = {}; nodes.forEach(n => { ES[n.dataset.i18n] = n.textContent; });
-const titleEs = document.title;
+const attrNodes = [['i18nAlt', 'alt'], ['i18nAria', 'aria-label'], ['i18nTitle', 'title']]
+  .flatMap(([key, attr]) => [...document.querySelectorAll('[data-' + key.replace(/[A-Z]/g, c => '-' + c.toLowerCase()) + ']')].map(n => [n, n.dataset[key], attr]));
 const descMeta = document.querySelector('meta[name="description"]');
-const descEs = descMeta ? descMeta.content : '';
 const langBtn = document.getElementById('langBtn');
 const os = detectOS();
-let lang = 'es';
-
-// Demo de la portada
-const code = document.getElementById('code');
-const preview = document.getElementById('preview');
-let edited = false;
-function render(){ if (preview) preview.srcdoc = code.value; }
+let lang = 'en';
+const txt = key => DICTS[lang][key] ?? DICTS.en[key];
 
 function setLang(l){
   lang = l;
@@ -614,43 +585,27 @@ function setLang(l){
   // Video de la página Para docentes en el idioma elegido.
   const vid = document.querySelector('.tch-video');
   if (vid && vid.dataset.lang !== l) { vid.dataset.lang = l; vid.src = 'media/multipad-modo-aula-' + l + '.mp4'; }
-  const dict = DICTS[l];
-  nodes.forEach(n => { n.textContent = dict ? (dict[n.dataset.i18n] ?? EN[n.dataset.i18n] ?? ES[n.dataset.i18n]) : ES[n.dataset.i18n]; });
+  nodes.forEach(n => { n.textContent = txt(n.dataset.i18n) ?? n.textContent; });
+  attrNodes.forEach(([n, key, attr]) => n.setAttribute(attr, txt(key)));
+  document.querySelectorAll('.zoom').forEach(b => b.setAttribute('aria-label', txt('hm.zoom') + ': ' + b.querySelector('img').alt));
   langBtn.value = l;
-  const titles = { en: document.body.dataset.titleEn, pt: document.body.dataset.titlePt, fr: document.body.dataset.titleFr };
-  document.title = titles[l] || titleEs;
-  const descs = { en: document.body.dataset.descEn, pt: document.body.dataset.descPt, fr: document.body.dataset.descFr };
-  if (descMeta) descMeta.content = descs[l] || descEs;
-  if (code && !edited) { code.value = SAMPLE[l]; render(); }
+  const cap = l[0].toUpperCase() + l[1], data = document.body.dataset;
+  document.title = data['title' + cap] || data.titleEn;
+  if (descMeta) descMeta.content = data['desc' + cap] || data.descEn;
   applyDownloads();
-  try { localStorage.setItem('mp-site-lang', l); } catch (e) {}
+  document.dispatchEvent(new CustomEvent('mp:lang', { detail: l }));
 }
 
 function applyDownloads(){
   document.querySelectorAll('.dl-link').forEach(a => {
     const url = DOWNLOADS[a.dataset.file];
     if (url) { a.href = url; a.removeAttribute('aria-disabled'); }
-    else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.textContent = DICTS[lang] ? DICTS[lang]['dl.notYet'] : 'Muy pronto'; }
+    else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.textContent = txt('dl.notYet'); }
   });
+  // Portada: el botón nombra el sistema del visitante y lleva a Descargas, donde están los pasos para instalar.
+  if (os && !/CrOS/.test(navigator.userAgent)) document.querySelectorAll('.os-dl').forEach(a => { a.textContent = txt('hm.for.' + os); });
   const name = document.getElementById('osName');
   if (name && os) name.textContent = OS_NAMES[os][lang];
-}
-
-if (code) {
-  const live = document.getElementById('liveChk');
-  const pos = document.getElementById('pos');
-  const updatePos = () => {
-    const before = code.value.slice(0, code.selectionStart).split('\n');
-    pos.textContent = `Ln ${before.length}, Col ${before.at(-1).length + 1}`;
-  };
-  code.addEventListener('input', () => { edited = true; if (live.checked) render(); updatePos(); });
-  code.addEventListener('click', updatePos);
-  code.addEventListener('keyup', updatePos);
-  code.addEventListener('keydown', e => {
-    if (e.key === 'Tab' && !e.shiftKey) { e.preventDefault(); code.setRangeText('  ', code.selectionStart, code.selectionEnd, 'end'); }
-    if (e.key === 'F5' || (e.key === 'Enter' && (e.ctrlKey || e.metaKey))) { e.preventDefault(); render(); }
-  });
-  document.getElementById('runBtn').addEventListener('click', render);
 }
 
 // Página de descargas: marca el sistema del visitante
@@ -667,18 +622,33 @@ menuBtn.addEventListener('click', () => {
   menuBtn.setAttribute('aria-expanded', String(open));
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && mainNav.classList.contains('open')) { mainNav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.focus(); } });
-langBtn.addEventListener('change', () => setLang(langBtn.value));
+langBtn.addEventListener('change', () => { setLang(langBtn.value); try { sessionStorage.setItem('mp-site-lang', lang); } catch (e) {} });
 document.querySelectorAll('.app-link').forEach(a => { a.href = APP_URL; a.rel = 'noopener'; });
 document.querySelectorAll('.teacher-link').forEach(a => { a.href = APP_URL + '#docente'; a.rel = 'noopener'; });
 if (REPO_URL) { const r = document.getElementById('repoLink'); r.href = REPO_URL; r.hidden = false; }
 
-let saved = null;
-try { saved = localStorage.getItem('mp-site-lang'); } catch (e) {}
-function browserLang(){
-  for (const l of navigator.languages || [navigator.language || 'es']) {
-    const c = String(l).slice(0, 2).toLowerCase();
-    if (c === 'es' || DICTS[c]) return c;
-  }
-  return 'en';
+// Capturas que se amplían
+document.addEventListener('click', e => {
+  const btn = e.target.closest('.zoom');
+  if (!btn) return;
+  const pic = btn.querySelector('img'), box = document.createElement('dialog');
+  box.className = 'big' + (pic.height > pic.width ? ' tall' : '');
+  box.setAttribute('aria-label', pic.alt);
+  const close = document.createElement('button'); close.type = 'button'; close.textContent = txt('hm.close'); close.onclick = () => box.close();
+  const img = new Image(); img.src = btn.dataset.full; img.alt = pic.alt;
+  box.append(close, img);
+  box.addEventListener('click', ev => { if (ev.target === box) box.close(); });
+  box.addEventListener('close', () => { box.remove(); btn.focus(); });
+  document.body.append(box); box.showModal();
+});
+
+// El sitio abre siempre en inglés. Si el visitante cambia de idioma, se respeta al pasar
+// de una página a otra en esa misma pestaña y se olvida al cerrarla.
+function startLang(){
+  let chosen = null;
+  try { chosen = sessionStorage.getItem('mp-site-lang'); localStorage.removeItem('mp-site-lang'); } catch (e) {}
+  setLang(DICTS[chosen] ? chosen : 'en');
 }
-setLang(saved && (saved === 'es' || DICTS[saved]) ? saved : browserLang());
+startLang();
+// Al volver con Atrás el navegador puede mostrar la página guardada sin ejecutar esto de nuevo.
+addEventListener('pageshow', e => { if (e.persisted) startLang(); });

@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Autor | Multipad</title>
-<meta name="description" content="Quién hace Multipad y con qué software libre está hecho.">
-<meta property="og:title" content="Autor | Multipad">
-<meta property="og:description" content="Quién hace Multipad y con qué software libre está hecho.">
+<title>Author | Multipad</title>
+<meta name="description" content="Who makes Multipad and which free software it is built with.">
+<meta property="og:title" content="Author | Multipad">
+<meta property="og:description" content="Who makes Multipad and which free software it is built with.">
+<meta property="og:image" content="https://multipad.leimbekwebstudio.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
@@ -14,69 +18,70 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=9">
+<link rel="stylesheet" href="css/home.css?v=1">
 </head>
-<body data-title-en="Author | Multipad" data-title-pt="Autor | Multipad" data-title-fr="Auteur | Multipad" data-desc-en="Who makes Multipad and which free software it is built with." data-desc-pt="Quem faz o Multipad e com qual software livre ele é feito." data-desc-fr="Qui crée Multipad et avec quels logiciels libres il est fait.">
-<a class="skip" href="#main" data-i18n="skip">Ir al contenido</a>
+<body data-title-es="Autor | Multipad" data-title-en="Author | Multipad" data-title-pt="Autor | Multipad" data-title-fr="Auteur | Multipad" data-desc-es="Quién hace Multipad y con qué software libre está hecho." data-desc-en="Who makes Multipad and which free software it is built with." data-desc-pt="Quem faz o Multipad e com qual software livre ele é feito." data-desc-fr="Qui crée Multipad et avec quels logiciels libres il est fait.">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="logo-mark.svg" alt="" width="30" height="30">Multipad</a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menú</button>
-    <nav class="nav" id="mainNav" aria-label="Principal">
-      <a href="funciones.html" data-i18n="nav.features">Funciones</a>
-      <a href="lenguajes.html" data-i18n="nav.langs">Lenguajes</a>
-      <a href="descargar.html" data-i18n="nav.download">Descargar</a>
-      <a href="docentes.html" data-i18n="nav.teachers">Docentes</a>
-      <a href="atajos.html" data-i18n="nav.keys">Atajos</a>
-      <a href="novedades.html" data-i18n="nav.news">Novedades</a>
-      <a href="preguntas.html" data-i18n="nav.faq">Preguntas</a>
-      <a href="donar.html" data-i18n="nav.donate">Donar</a>
-      <a href="autor.html" data-i18n="nav.author" aria-current="page">Autor</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menu</button>
+    <nav class="nav" id="mainNav" data-i18n-aria="nav.aria" aria-label="Main menu">
+      <a href="funciones.html" data-i18n="nav.features">Features</a>
+      <a href="lenguajes.html" data-i18n="nav.langs">Languages</a>
+      <a href="descargar.html" data-i18n="nav.download">Download</a>
+      <a href="docentes.html" data-i18n="nav.teachers">Teachers</a>
+      <a href="atajos.html" data-i18n="nav.keys">Shortcuts</a>
+      <a href="novedades.html" data-i18n="nav.news">News</a>
+      <a href="preguntas.html" data-i18n="nav.faq">FAQ</a>
+      <a href="donar.html" data-i18n="nav.donate">Donate</a>
+      <a href="autor.html" data-i18n="nav.author" aria-current="page">Author</a>
     </nav>
-    <select class="lang" id="langBtn" aria-label="Idioma / Language">
-      <option value="es">ES</option>
+    <select class="lang" id="langBtn" data-i18n-aria="lang.aria" aria-label="Language">
       <option value="en">EN</option>
+      <option value="es">ES</option>
       <option value="pt">PT</option>
       <option value="fr">FR</option>
     </select>
-    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Descargar</a>
+    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Download</a>
   </div>
 </header>
 <main id="main">
 <section class="page-head" style="border-top:0">
   <div class="wrap">
-    <h1 data-i18n="au.h1">Quién hace Multipad</h1>
-    <p class="lede" data-i18n="au.lede">Multipad lo diseña y programa Gustavo Leimbek, desarrollador web en Las Vegas, Nevada, y es un producto de Leimbek Web Studio.</p>
+    <h1 data-i18n="au.h1">Who makes Multipad</h1>
+    <p class="lede" data-i18n="au.lede">Multipad is designed and built by Gustavo Leimbek, a web developer in Las Vegas, Nevada, and is a Leimbek Web Studio product.</p>
   </div>
 </section>
 <section class="page-body">
   <div class="wrap two">
     <div class="prose">
-      <h2 style="margin-top:0" data-i18n="au.bioTitle">Sobre el autor</h2>
-      <p data-i18n="au.bio1">Gustavo trabajó 15 años como jefe de sistemas editoriales del periódico El Sol de Hidalgo, en México, a cargo de redes, servidores y del equipo de la redacción. Desde 2016 da soporte técnico remoto en Estados Unidos.</p>
-      <p data-i18n="au.bio2">Estudió desarrollo de software y web, y hoy es asistente docente de programación en un college de Las Vegas. Hace sitios y sistemas para pequeños negocios, y herramientas para enseñar a programar.</p>
-      <h2 data-i18n="au.otherTitle">Otros proyectos</h2>
+      <h2 style="margin-top:0" data-i18n="au.bioTitle">About the author</h2>
+      <p data-i18n="au.bio1">Gustavo spent 15 years as head of editorial systems at the newspaper El Sol de Hidalgo in Mexico, in charge of networks, servers and newsroom equipment. Since 2016 he has provided remote technical support in the United States.</p>
+      <p data-i18n="au.bio2">He studied software and web development and is now a programming teaching assistant at a college in Las Vegas. He builds websites and systems for small businesses, and tools for teaching people to code.</p>
+      <h2 data-i18n="au.otherTitle">Other projects</h2>
       <ul>
-        <li><a href="https://gleimbek.github.io/TeachPrompt/">TeachPrompt</a><span data-i18n="au.p1">: prompts para que docentes creen material visual con IA.</span></li>
-        <li><a href="https://gleimbek.github.io/Pronunzia-Master/">Pronunzia Master</a><span data-i18n="au.p2">: práctica de pronunciación en inglés con reconocimiento de voz.</span></li>
+        <li><a href="https://gleimbek.github.io/TeachPrompt/">TeachPrompt</a><span data-i18n="au.p1">: prompts that help teachers create visual material with AI.</span></li>
+        <li><a href="https://gleimbek.github.io/Pronunzia-Master/">Pronunzia Master</a><span data-i18n="au.p2">: English pronunciation practice with speech recognition.</span></li>
       </ul>
-      <h2 data-i18n="au.contactTitle">Contacto</h2>
+      <h2 data-i18n="au.contactTitle">Contact</h2>
       <ul>
-        <li><a href="https://gleimbek.github.io/portfolio/" data-i18n="au.portfolio">Portafolio</a></li>
+        <li><a href="https://gleimbek.github.io/portfolio/" data-i18n="au.portfolio">Portfolio</a></li>
         <li><a href="https://github.com/gleimbek">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/gleimbek/">LinkedIn</a></li>
       </ul>
     </div>
     <div>
-      <h2 data-i18n="au.creditsTitle">Hecho con software libre</h2>
-      <p class="intro" style="margin-bottom:20px" data-i18n="au.creditsIntro">Multipad usa estos proyectos de código abierto. Gracias a quienes los mantienen.</p>
+      <h2 data-i18n="au.creditsTitle">Built with free software</h2>
+      <p class="intro" style="margin-bottom:20px" data-i18n="au.creditsIntro">Multipad uses these open source projects. Thanks to the people who maintain them.</p>
       <table>
         <tbody>
-          <tr><td><a href="https://codemirror.net/">CodeMirror 6</a></td><td data-i18n="au.cr1">El editor de texto</td></tr>
-          <tr><td><a href="https://pyodide.org/">Pyodide</a></td><td data-i18n="au.cr2">Python en el navegador</td></tr>
-          <tr><td><a href="https://sql.js.org/">sql.js</a></td><td data-i18n="au.cr3">SQLite en el navegador</td></tr>
-          <tr><td><a href="https://marked.js.org/">marked</a>, <a href="https://github.com/cure53/DOMPurify">DOMPurify</a></td><td data-i18n="au.cr4">Vista previa de Markdown</td></tr>
-          <tr><td><a href="https://judge0.com/">Judge0</a></td><td data-i18n="au.cr5">Ejecución de lenguajes compilados</td></tr>
+          <tr><td><a href="https://codemirror.net/">CodeMirror 6</a></td><td data-i18n="au.cr1">The text editor</td></tr>
+          <tr><td><a href="https://pyodide.org/">Pyodide</a></td><td data-i18n="au.cr2">Python in the browser</td></tr>
+          <tr><td><a href="https://sql.js.org/">sql.js</a></td><td data-i18n="au.cr3">SQLite in the browser</td></tr>
+          <tr><td><a href="https://marked.js.org/">marked</a>, <a href="https://github.com/cure53/DOMPurify">DOMPurify</a></td><td data-i18n="au.cr4">Markdown preview</td></tr>
+          <tr><td><a href="https://judge0.com/">Judge0</a></td><td data-i18n="au.cr5">Running compiled languages</td></tr>
         </tbody>
       </table>
     </div>
@@ -84,17 +89,19 @@
 </section>
 <section class="cta-band">
   <div class="wrap">
-    <h2 data-i18n="band.title">Descárgalo gratis para tu computadora, tablet o celular</h2>
-    <a class="btn btn-main" href="descargar.html" data-i18n="band.btn">Ir a descargas</a>
+    <h2 data-i18n="band.title">Download it free for your computer, tablet or phone</h2>
+    <a class="btn btn-main" href="descargar.html" data-i18n="band.btn">Go to downloads</a>
   </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
-    <span data-i18n="foot">Multipad es un producto de Leimbek Web Studio.</span>
-    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacidad</a> <a href="#" id="repoLink" hidden data-i18n="code">Código en GitHub</a></span>
+    <span data-i18n="foot">Multipad is a Leimbek Web Studio product.</span>
+    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacy</a> <a href="#" id="repoLink" hidden data-i18n="code">Code on GitHub</a></span>
   </div>
 </footer>
-<script src="js/site.js?v=20"></script>
+<script src="js/home-i18n.js?v=1"></script>
+<script src="js/es.js?v=1"></script>
+<script src="js/site.js?v=22"></script>
 </body>
 </html>

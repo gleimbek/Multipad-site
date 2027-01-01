@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lenguajes y ejecución | Multipad</title>
-<meta name="description" content="Qué lenguajes ejecuta Multipad y dónde corre cada uno.">
-<meta property="og:title" content="Lenguajes y ejecución | Multipad">
-<meta property="og:description" content="Qué lenguajes ejecuta Multipad y dónde corre cada uno.">
+<title>Languages and running code | Multipad</title>
+<meta name="description" content="Which languages Multipad runs and where each one runs.">
+<meta property="og:title" content="Languages and running code | Multipad">
+<meta property="og:description" content="Which languages Multipad runs and where each one runs.">
+<meta property="og:image" content="https://multipad.leimbekwebstudio.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
@@ -14,81 +18,85 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=9">
+<link rel="stylesheet" href="css/home.css?v=1">
 </head>
-<body data-title-en="Languages and running code | Multipad" data-title-pt="Linguagens e execução | Multipad" data-title-fr="Langages et exécution | Multipad" data-desc-en="Which languages Multipad runs and where each one runs." data-desc-pt="Quais linguagens o Multipad executa e onde cada uma roda." data-desc-fr="Quels langages Multipad exécute et où chacun tourne.">
-<a class="skip" href="#main" data-i18n="skip">Ir al contenido</a>
+<body data-title-es="Lenguajes y ejecución | Multipad" data-title-en="Languages and running code | Multipad" data-title-pt="Linguagens e execução | Multipad" data-title-fr="Langages et exécution | Multipad" data-desc-es="Qué lenguajes ejecuta Multipad y dónde corre cada uno." data-desc-en="Which languages Multipad runs and where each one runs." data-desc-pt="Quais linguagens o Multipad executa e onde cada uma roda." data-desc-fr="Quels langages Multipad exécute et où chacun tourne.">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="logo-mark.svg" alt="" width="30" height="30">Multipad</a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menú</button>
-    <nav class="nav" id="mainNav" aria-label="Principal">
-      <a href="funciones.html" data-i18n="nav.features">Funciones</a>
-      <a href="lenguajes.html" data-i18n="nav.langs" aria-current="page">Lenguajes</a>
-      <a href="descargar.html" data-i18n="nav.download">Descargar</a>
-      <a href="docentes.html" data-i18n="nav.teachers">Docentes</a>
-      <a href="atajos.html" data-i18n="nav.keys">Atajos</a>
-      <a href="novedades.html" data-i18n="nav.news">Novedades</a>
-      <a href="preguntas.html" data-i18n="nav.faq">Preguntas</a>
-      <a href="donar.html" data-i18n="nav.donate">Donar</a>
-      <a href="autor.html" data-i18n="nav.author">Autor</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menu</button>
+    <nav class="nav" id="mainNav" data-i18n-aria="nav.aria" aria-label="Main menu">
+      <a href="funciones.html" data-i18n="nav.features">Features</a>
+      <a href="lenguajes.html" data-i18n="nav.langs" aria-current="page">Languages</a>
+      <a href="descargar.html" data-i18n="nav.download">Download</a>
+      <a href="docentes.html" data-i18n="nav.teachers">Teachers</a>
+      <a href="atajos.html" data-i18n="nav.keys">Shortcuts</a>
+      <a href="novedades.html" data-i18n="nav.news">News</a>
+      <a href="preguntas.html" data-i18n="nav.faq">FAQ</a>
+      <a href="donar.html" data-i18n="nav.donate">Donate</a>
+      <a href="autor.html" data-i18n="nav.author">Author</a>
     </nav>
-    <select class="lang" id="langBtn" aria-label="Idioma / Language">
-      <option value="es">ES</option>
+    <select class="lang" id="langBtn" data-i18n-aria="lang.aria" aria-label="Language">
       <option value="en">EN</option>
+      <option value="es">ES</option>
       <option value="pt">PT</option>
       <option value="fr">FR</option>
     </select>
-    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Descargar</a>
+    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Download</a>
   </div>
 </header>
 <main id="main">
 <section class="page-head" style="border-top:0">
   <div class="wrap">
-    <h1 data-i18n="lang.h1">Lenguajes y ejecución</h1>
-    <p class="lede" data-i18n="lang.lede">Multipad reconoce el lenguaje por la extensión del archivo. Si no acierta, lo cambias desde el menú Lenguaje o con Alt+L.</p>
+    <h1 data-i18n="lang.h1">Languages and running code</h1>
+    <p class="lede" data-i18n="lang.lede">Multipad picks the language from the file extension. If it gets it wrong, change it from the Language menu or with Alt+L.</p>
   </div>
 </section>
 <section class="page-body">
   <div class="wrap">
+    <figure class="shot"><button type="button" class="zoom" data-full="img/languages.webp"><img src="img/languages-sm.webp" srcset="img/languages-sm.webp 900w, img/languages.webp 1800w" sizes="(max-width:960px) 94vw, 650px" width="1200" height="750" data-i18n-alt="alt.langs" alt="Language menu open in Multipad, with a check mark on HTML" loading="lazy" decoding="async"></button></figure>
     <table>
-      <thead><tr><th data-i18n="thLang">Lenguaje</th><th data-i18n="thDoes">Qué hace al pulsar Ejecutar</th><th data-i18n="thWhere">Dónde corre</th></tr></thead>
+      <thead><tr><th data-i18n="thLang">Language</th><th data-i18n="thDoes">What Run does</th><th data-i18n="thWhere">Where it runs</th></tr></thead>
       <tbody>
-        <tr><td>HTML</td><td data-i18n="l1">Vista previa en vivo, con los .css y .js que enlaza si están abiertos en Multipad</td><td><span class="where w-browser" data-i18n="browser">Tu navegador</span></td></tr>
-        <tr><td>CSS</td><td data-i18n="l1b">Muestra el HTML que lo enlaza o una página de ejemplo</td><td><span class="where w-browser" data-i18n="browser">Tu navegador</span></td></tr>
-        <tr><td>JavaScript</td><td data-i18n="l2">Muestra el HTML que lo enlaza; si no hay, lo ejecuta y muestra console.log en la consola</td><td><span class="where w-browser" data-i18n="browser">Tu navegador</span></td></tr>
-        <tr><td>Python</td><td data-i18n="l3">Lo ejecuta con Pyodide; input() lee de la caja stdin</td><td><span class="where w-browser" data-i18n="browser">Tu navegador</span></td></tr>
-        <tr><td>SQL</td><td data-i18n="l4">Lo ejecuta en SQLite y muestra las tablas de resultado</td><td><span class="where w-browser" data-i18n="browser">Tu navegador</span></td></tr>
-        <tr><td>Markdown, SVG</td><td data-i18n="l5">Vista previa</td><td><span class="where w-browser" data-i18n="browser">Tu navegador</span></td></tr>
-        <tr><td>JSON</td><td data-i18n="l5b">Revisa que sea válido y lo formatea</td><td><span class="where w-browser" data-i18n="browser">Tu navegador</span></td></tr>
-        <tr><td>Java, C, C++, C#, Kotlin, Go, Rust, Ruby, PHP, Bash, TypeScript</td><td data-i18n="l6">Compila y ejecuta</td><td><span class="where w-server" data-i18n="server">Servidor Judge0</span></td></tr>
-        <tr><td>YAML, PowerShell, JSX, TSX</td><td data-i18n="l7">Edición con resaltado</td><td><span class="where w-edit" data-i18n="editOnly">Solo edición</span></td></tr>
+        <tr><td>HTML</td><td data-i18n="l1">Live preview, including the .css and .js files it links if they are open in Multipad</td><td><span class="where w-browser" data-i18n="browser">Your browser</span></td></tr>
+        <tr><td>CSS</td><td data-i18n="l1b">Shows the HTML that links it, or a sample page</td><td><span class="where w-browser" data-i18n="browser">Your browser</span></td></tr>
+        <tr><td>JavaScript</td><td data-i18n="l2">Shows the HTML that links it; otherwise runs it and prints console.log to the console</td><td><span class="where w-browser" data-i18n="browser">Your browser</span></td></tr>
+        <tr><td>Python</td><td data-i18n="l3">Runs it with Pyodide; input() reads from the stdin box</td><td><span class="where w-browser" data-i18n="browser">Your browser</span></td></tr>
+        <tr><td>SQL</td><td data-i18n="l4">Runs it in SQLite and shows the result tables</td><td><span class="where w-browser" data-i18n="browser">Your browser</span></td></tr>
+        <tr><td>Markdown, SVG</td><td data-i18n="l5">Preview</td><td><span class="where w-browser" data-i18n="browser">Your browser</span></td></tr>
+        <tr><td>JSON</td><td data-i18n="l5b">Checks that it is valid and formats it</td><td><span class="where w-browser" data-i18n="browser">Your browser</span></td></tr>
+        <tr><td>Java, C, C++, C#, Kotlin, Go, Rust, Ruby, PHP, Bash, TypeScript</td><td data-i18n="l6">Compiles and runs</td><td><span class="where w-server" data-i18n="server">Judge0 server</span></td></tr>
+        <tr><td>YAML, PowerShell, JSX, TSX</td><td data-i18n="l7">Editing with highlighting</td><td><span class="where w-edit" data-i18n="editOnly">Editing only</span></td></tr>
       </tbody>
     </table>
     <div class="prose">
-      <h2 data-i18n="lang.privTitle">Qué sale de tu dispositivo</h2>
-      <p data-i18n="lang.privP">HTML, CSS, JavaScript, Python y SQL nunca salen de tu dispositivo. Los lenguajes compilados se envían al servidor Judge0 para ejecutarse. Por defecto Multipad usa la instancia pública de Judge0; en Ejecutar, Servidor para Java, C++, C#… puedes usar Judge0 por RapidAPI con tu clave o tu propio servidor.</p>
-      <h2 data-i18n="lang.inTitle">Programas que leen del teclado</h2>
-      <p data-i18n="lang.inP">Si tu programa usa input(), Scanner o cin, escribe las respuestas en la caja stdin, una por línea, antes de ejecutar. En Java, la clase pública debe llamarse Main.</p>
-      <h2 data-i18n="lang.imgTitle">Imágenes en la vista previa</h2>
-      <p data-i18n="lang.imgP">Si abriste una carpeta, Multipad busca las imágenes en esa carpeta respetando la ruta. Si no, las busca por nombre en la sección Imágenes del panel lateral, donde puedes agregarlas arrastrándolas a la ventana.</p>
-      <p class="note" data-i18n="lang.note">Python descarga unos 12 MB la primera vez que lo usas.</p>
+      <h2 data-i18n="lang.privTitle">What leaves your device</h2>
+      <p data-i18n="lang.privP">HTML, CSS, JavaScript, Python and SQL never leave your device. Compiled languages are sent to the Judge0 server to run. By default Multipad uses the public Judge0 instance; in Run, Server for Java, C++, C#… you can use Judge0 through RapidAPI with your key, or your own server.</p>
+      <h2 data-i18n="lang.inTitle">Programs that read keyboard input</h2>
+      <p data-i18n="lang.inP">If your program uses input(), Scanner or cin, type the answers in the stdin box, one per line, before running. In Java, the public class must be named Main.</p>
+      <h2 data-i18n="lang.imgTitle">Images in the preview</h2>
+      <p data-i18n="lang.imgP">If you opened a folder, Multipad looks for images in that folder following the path. Otherwise it looks for them by name in the Images section of the side panel, where you can add them by dragging them onto the window.</p>
+      <p class="note" data-i18n="lang.note">Python downloads about 12 MB the first time you use it.</p>
     </div>
   </div>
 </section>
 <section class="cta-band">
   <div class="wrap">
-    <h2 data-i18n="band.title">Descárgalo gratis para tu computadora, tablet o celular</h2>
-    <a class="btn btn-main" href="descargar.html" data-i18n="band.btn">Ir a descargas</a>
+    <h2 data-i18n="band.title">Download it free for your computer, tablet or phone</h2>
+    <a class="btn btn-main" href="descargar.html" data-i18n="band.btn">Go to downloads</a>
   </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
-    <span data-i18n="foot">Multipad es un producto de Leimbek Web Studio.</span>
-    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacidad</a> <a href="#" id="repoLink" hidden data-i18n="code">Código en GitHub</a></span>
+    <span data-i18n="foot">Multipad is a Leimbek Web Studio product.</span>
+    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacy</a> <a href="#" id="repoLink" hidden data-i18n="code">Code on GitHub</a></span>
   </div>
 </footer>
-<script src="js/site.js?v=20"></script>
+<script src="js/home-i18n.js?v=1"></script>
+<script src="js/es.js?v=1"></script>
+<script src="js/site.js?v=22"></script>
 </body>
 </html>

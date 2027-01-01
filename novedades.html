@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Novedades | Multipad</title>
-<meta name="description" content="Versiones nuevas y cambios de Multipad.">
-<meta property="og:title" content="Novedades | Multipad">
-<meta property="og:description" content="Versiones nuevas y cambios de Multipad.">
+<title>News | Multipad</title>
+<meta name="description" content="New versions and changes to Multipad.">
+<meta property="og:title" content="News | Multipad">
+<meta property="og:description" content="New versions and changes to Multipad.">
+<meta property="og:image" content="https://multipad.leimbekwebstudio.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
@@ -14,74 +18,78 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=9">
+<link rel="stylesheet" href="css/home.css?v=1">
 </head>
-<body data-title-en="News | Multipad" data-title-pt="Novidades | Multipad" data-title-fr="Nouveautés | Multipad" data-desc-en="New versions and changes to Multipad." data-desc-pt="Versões novas e mudanças do Multipad." data-desc-fr="Nouvelles versions et changements de Multipad.">
-<a class="skip" href="#main" data-i18n="skip">Ir al contenido</a>
+<body data-title-es="Novedades | Multipad" data-title-en="News | Multipad" data-title-pt="Novidades | Multipad" data-title-fr="Nouveautés | Multipad" data-desc-es="Versiones nuevas y cambios de Multipad." data-desc-en="New versions and changes to Multipad." data-desc-pt="Versões novas e mudanças do Multipad." data-desc-fr="Nouvelles versions et changements de Multipad.">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="logo-mark.svg" alt="" width="30" height="30">Multipad</a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menú</button>
-    <nav class="nav" id="mainNav" aria-label="Principal">
-      <a href="funciones.html" data-i18n="nav.features">Funciones</a>
-      <a href="lenguajes.html" data-i18n="nav.langs">Lenguajes</a>
-      <a href="descargar.html" data-i18n="nav.download">Descargar</a>
-      <a href="docentes.html" data-i18n="nav.teachers">Docentes</a>
-      <a href="atajos.html" data-i18n="nav.keys">Atajos</a>
-      <a href="novedades.html" data-i18n="nav.news" aria-current="page">Novedades</a>
-      <a href="preguntas.html" data-i18n="nav.faq">Preguntas</a>
-      <a href="donar.html" data-i18n="nav.donate">Donar</a>
-      <a href="autor.html" data-i18n="nav.author">Autor</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menu</button>
+    <nav class="nav" id="mainNav" data-i18n-aria="nav.aria" aria-label="Main menu">
+      <a href="funciones.html" data-i18n="nav.features">Features</a>
+      <a href="lenguajes.html" data-i18n="nav.langs">Languages</a>
+      <a href="descargar.html" data-i18n="nav.download">Download</a>
+      <a href="docentes.html" data-i18n="nav.teachers">Teachers</a>
+      <a href="atajos.html" data-i18n="nav.keys">Shortcuts</a>
+      <a href="novedades.html" data-i18n="nav.news" aria-current="page">News</a>
+      <a href="preguntas.html" data-i18n="nav.faq">FAQ</a>
+      <a href="donar.html" data-i18n="nav.donate">Donate</a>
+      <a href="autor.html" data-i18n="nav.author">Author</a>
     </nav>
-    <select class="lang" id="langBtn" aria-label="Idioma / Language">
-      <option value="es">ES</option>
+    <select class="lang" id="langBtn" data-i18n-aria="lang.aria" aria-label="Language">
       <option value="en">EN</option>
+      <option value="es">ES</option>
       <option value="pt">PT</option>
       <option value="fr">FR</option>
     </select>
-    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Descargar</a>
+    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Download</a>
   </div>
 </header>
 <main id="main">
 <section class="page-head" style="border-top:0">
   <div class="wrap">
-    <h1 data-i18n="news.h1">Novedades</h1>
-    <p class="lede" data-i18n="news.lede">Versiones nuevas y cambios de Multipad.</p>
+    <h1 data-i18n="news.h1">News</h1>
+    <p class="lede" data-i18n="news.lede">New versions and changes to Multipad.</p>
   </div>
 </section>
 <section class="page-body">
   <div class="wrap" style="max-width:860px">
     <ul class="news">
-      <li><time datetime="2026-12" data-i18n="n13d">Versión 1.9.5, diciembre de 2026</time><p data-i18n="n13p">En la vista Run, los enlaces a una sección de la misma página (#seccion) bajan hasta ella. Todo Aula, incluido el archivo register.txt, aparece en el idioma del editor.</p></li>
-      <li><time datetime="2026-12" data-i18n="n12d">Versión 1.9.4, diciembre de 2026</time><p data-i18n="n12p">Las imágenes y tablas que el docente pega en las instrucciones ahora le llegan al alumno dentro del ejercicio. El alumno puede agrandar el panel de instrucciones.</p></li>
-      <li><time datetime="2026-12" data-i18n="n11d">Versión 1.9.3, diciembre de 2026</time><p data-i18n="n11p">Con un ejercicio abierto aparece el menú Alumno en lugar de Aula. Salir del ejercicio vacía el editor, igual que Entregar, y antes ofrece descargar una copia.</p></li>
-      <li><time datetime="2026-12" data-i18n="n10d">Versión 1.9.2, diciembre de 2026</time><p data-i18n="n10p">Multipad siempre abre como editor normal, sin ejercicios activos ni menú Aula. Un ejercicio sin entregar continúa al abrir otra vez su archivo .mpaula.</p></li>
-      <li><time datetime="2026-12" data-i18n="n9d">Versión 1.9.1, diciembre de 2026</time><p data-i18n="n9p">Los ejercicios del modo aula llevan código, imágenes, audio y video en un archivo .mpaula, y las entregas llegan a Revisar entregas sin pasar por Canvas. Al entregar, el editor queda vacío. Las pruebas automáticas y el enlace para compartir ya no están al crear ejercicios. La vista previa abre las demás páginas del proyecto, las imágenes y los enlaces externos. Cerrar todo vacía el editor y antes ofrece una copia.</p></li>
-      <li><time datetime="2026-11" data-i18n="n8d">Versión 1.7.0, noviembre de 2026</time><p data-i18n="n8p">En el modo aula, el docente escribe su solución y Multipad genera las pruebas a partir de ella, incluidas las que revisan el código fuente, como &amp;ndash; o &amp;#8226;. En Revisar entregas, el botón Comparar muestra el código del alumno junto a la solución con las diferencias marcadas. Las instrucciones tienen una barra de formato con negrita, títulos, listas, resaltado y colores.</p></li>
-      <li><time datetime="2026-11" data-i18n="n7d">Versión 1.6.0, noviembre de 2026</time><p data-i18n="n7p">En los ejercicios del modo aula el alumno solo puede pegar lo que copie de los archivos del ejercicio, y no puede abrir ni crear otros archivos. Multipad registra cómo escribe el código: en Revisar entregas ves qué porcentaje tecleó y puedes reproducir su trabajo cambio por cambio. El bloqueo viene activado y se puede quitar por ejercicio.</p></li>
-      <li><time datetime="2026-11" data-i18n="n6d">Versión 1.5.0, noviembre de 2026</time><p data-i18n="n6p">Llega el modo aula: el docente crea un ejercicio con pruebas automáticas y lo comparte con un enlace; el alumno lo comprueba y entrega un .zip; el docente revisa todas las entregas en una tabla. Se activa en Ajustes, con Mostrar herramientas para docentes.</p></li>
-      <li><time datetime="2026-11" data-i18n="n5d">Versión 1.4.0, noviembre de 2026</time><p data-i18n="n5p">Multipad ya está en portugués y francés, además de español e inglés. El botón de idioma abre un menú con los cuatro, y la primera vez Multipad usa el idioma de tu navegador.</p></li>
-      <li><time datetime="2026-11" data-i18n="n4d">Versión 1.3.3, noviembre de 2026</time><p data-i18n="n4p">Si pulsas Abrir mientras la ventana para elegir archivos ya está abierta, Multipad te avisa en lugar de mostrar un error.</p></li>
-      <li><time datetime="2026-11" data-i18n="n3d">Versión 1.3.2, noviembre de 2026</time><p data-i18n="n3p">Carpetas en Documentos del espacio: crea carpetas y subcarpetas, mueve archivos arrastrándolos y guarda una carpeta completa en el disco, o como .zip en Android, Firefox y iPhone. El indicador de archivo abierto ahora es un ícono de ventana, para no confundirlo con los cambios sin guardar.</p></li>
-      <li><time datetime="2026-11" data-i18n="n2d">Versión 1.3.1, noviembre de 2026</time><p data-i18n="n2p">Guardar todo ahora guarda también los documentos nuevos: te pregunta dónde guardar cada uno. Llegan los instaladores para Windows, Mac, Linux y Android.</p></li>
-      <li><time datetime="2026-11" data-i18n="n1d">Noviembre de 2026</time><p data-i18n="n1p">Sale el sitio de Multipad. La versión 1.3.0 incluye paneles, varias ventanas, ejecución de código y marcado de errores mientras escribes.</p></li>
+      <li><time datetime="2026-12" data-i18n="n14d">Version 1.9.6, December 2026</time><p data-i18n="n14p">Software update. No new features.</p></li>
+      <li><time datetime="2026-12" data-i18n="n13d">Version 1.9.5, December 2026</time><p data-i18n="n13p">In the Run view, links to a section of the same page (#section) now scroll to it. All of Classroom, including the register.txt file, follows the editor language.</p></li>
+      <li><time datetime="2026-12" data-i18n="n12d">Version 1.9.4, December 2026</time><p data-i18n="n12p">Images and tables that the teacher pastes into the instructions now reach the student inside the exercise. Students can enlarge the instructions panel.</p></li>
+      <li><time datetime="2026-12" data-i18n="n11d">Version 1.9.3, December 2026</time><p data-i18n="n11p">While an exercise is open, the Student menu appears instead of Classroom. Leaving the exercise clears the editor, just like Submit, and first offers a copy to download.</p></li>
+      <li><time datetime="2026-12" data-i18n="n10d">Version 1.9.2, December 2026</time><p data-i18n="n10p">Multipad always opens as a regular editor, with no active exercise and no Classroom menu. An unsubmitted exercise continues when you open its .mpaula file again.</p></li>
+      <li><time datetime="2026-12" data-i18n="n9d">Version 1.9.1, December 2026</time><p data-i18n="n9p">Classroom exercises carry code, images, audio and video in a .mpaula file, and submissions arrive in Review submissions without going through Canvas. Submitting clears the editor. Automatic tests and the share link are no longer part of creating exercises. The preview opens the project's other pages, images and external links. Close all empties the editor and offers a copy first.</p></li>
+      <li><time datetime="2026-11" data-i18n="n8d">Version 1.7.0, November 2026</time><p data-i18n="n8p">In classroom mode, teachers write their solution and Multipad generates the tests from it, including ones that check the source code, such as &amp;ndash; or &amp;#8226;. In Review submissions, the Compare button shows the student's code next to the solution with the differences marked. Instructions have a formatting bar with bold, headings, lists, highlighting and colors.</p></li>
+      <li><time datetime="2026-11" data-i18n="n7d">Version 1.6.0, November 2026</time><p data-i18n="n7p">In classroom exercises, students can only paste what they copy from the exercise files, and they cannot open or create other files. Multipad records how they write the code: in Review submissions you see what share they typed and can replay their work change by change. The block is on by default and can be turned off per exercise.</p></li>
+      <li><time datetime="2026-11" data-i18n="n6d">Version 1.5.0, November 2026</time><p data-i18n="n6p">Classroom mode arrives: the teacher builds an exercise with automatic tests and shares it with a link; the student checks it and submits a .zip; the teacher reviews every submission in one table. Turn it on in Settings with Show teacher tools.</p></li>
+      <li><time datetime="2026-11" data-i18n="n5d">Version 1.4.0, November 2026</time><p data-i18n="n5p">Multipad now speaks Portuguese and French, as well as Spanish and English. The language button opens a menu with all four, and the first time Multipad uses your browser language.</p></li>
+      <li><time datetime="2026-11" data-i18n="n4d">Version 1.3.3, November 2026</time><p data-i18n="n4p">If you press Open while the file picker is already open, Multipad tells you instead of showing an error.</p></li>
+      <li><time datetime="2026-11" data-i18n="n3d">Version 1.3.2, November 2026</time><p data-i18n="n3p">Folders in Workspace documents: create folders and subfolders, move files by dragging them, and save a whole folder to disk, or as a .zip on Android, Firefox and iPhone. The open-file marker is now a window icon, so it no longer looks like unsaved changes.</p></li>
+      <li><time datetime="2026-11" data-i18n="n2d">Version 1.3.1, November 2026</time><p data-i18n="n2p">Save all now saves new documents too: it asks where to save each one. Installers for Windows, Mac, Linux and Android arrive.</p></li>
+      <li><time datetime="2026-11" data-i18n="n1d">November 2026</time><p data-i18n="n1p">The Multipad site launches. Version 1.3.0 includes panes, multiple windows, running code and errors marked as you type.</p></li>
     </ul>
-    <p class="note" data-i18n="updNote">Cuando hay una versión nueva, la app te avisa y se actualiza con un toque.</p>
+    <p class="note" data-i18n="updNote">When there is a new version, the app tells you and updates with one tap.</p>
   </div>
 </section>
 <section class="cta-band">
   <div class="wrap">
-    <h2 data-i18n="band.title">Descárgalo gratis para tu computadora, tablet o celular</h2>
-    <a class="btn btn-main" href="descargar.html" data-i18n="band.btn">Ir a descargas</a>
+    <h2 data-i18n="band.title">Download it free for your computer, tablet or phone</h2>
+    <a class="btn btn-main" href="descargar.html" data-i18n="band.btn">Go to downloads</a>
   </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
-    <span data-i18n="foot">Multipad es un producto de Leimbek Web Studio.</span>
-    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacidad</a> <a href="#" id="repoLink" hidden data-i18n="code">Código en GitHub</a></span>
+    <span data-i18n="foot">Multipad is a Leimbek Web Studio product.</span>
+    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacy</a> <a href="#" id="repoLink" hidden data-i18n="code">Code on GitHub</a></span>
   </div>
 </footer>
-<script src="js/site.js?v=20"></script>
+<script src="js/home-i18n.js?v=1"></script>
+<script src="js/es.js?v=1"></script>
+<script src="js/site.js?v=22"></script>
 </body>
 </html>

@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Funciones | Multipad</title>
-<meta name="description" content="Paneles, varias ventanas, ejecución de código, errores al escribir y más.">
-<meta property="og:title" content="Funciones | Multipad">
-<meta property="og:description" content="Paneles, varias ventanas, ejecución de código, errores al escribir y más.">
+<title>Features | Multipad</title>
+<meta name="description" content="Panes, multiple windows, running code, errors as you type and more.">
+<meta property="og:title" content="Features | Multipad">
+<meta property="og:description" content="Panes, multiple windows, running code, errors as you type and more.">
+<meta property="og:image" content="https://multipad.leimbekwebstudio.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
@@ -14,114 +18,117 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=9">
+<link rel="stylesheet" href="css/home.css?v=1">
 </head>
-<body data-title-en="Features | Multipad" data-title-pt="Recursos | Multipad" data-title-fr="Fonctionnalités | Multipad" data-desc-en="Panes, multiple windows, running code, errors as you type and more." data-desc-pt="Painéis, várias janelas, execução de código, erros enquanto você digita e mais." data-desc-fr="Volets, plusieurs fenêtres, exécution de code, erreurs pendant la saisie et plus.">
-<a class="skip" href="#main" data-i18n="skip">Ir al contenido</a>
+<body data-title-es="Funciones | Multipad" data-title-en="Features | Multipad" data-title-pt="Recursos | Multipad" data-title-fr="Fonctionnalités | Multipad" data-desc-es="Paneles, varias ventanas, ejecución de código, errores al escribir y más." data-desc-en="Panes, multiple windows, running code, errors as you type and more." data-desc-pt="Painéis, várias janelas, execução de código, erros enquanto você digita e mais." data-desc-fr="Volets, plusieurs fenêtres, exécution de code, erreurs pendant la saisie et plus.">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="logo-mark.svg" alt="" width="30" height="30">Multipad</a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menú</button>
-    <nav class="nav" id="mainNav" aria-label="Principal">
-      <a href="funciones.html" data-i18n="nav.features" aria-current="page">Funciones</a>
-      <a href="lenguajes.html" data-i18n="nav.langs">Lenguajes</a>
-      <a href="descargar.html" data-i18n="nav.download">Descargar</a>
-      <a href="docentes.html" data-i18n="nav.teachers">Docentes</a>
-      <a href="atajos.html" data-i18n="nav.keys">Atajos</a>
-      <a href="novedades.html" data-i18n="nav.news">Novedades</a>
-      <a href="preguntas.html" data-i18n="nav.faq">Preguntas</a>
-      <a href="donar.html" data-i18n="nav.donate">Donar</a>
-      <a href="autor.html" data-i18n="nav.author">Autor</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menu</button>
+    <nav class="nav" id="mainNav" data-i18n-aria="nav.aria" aria-label="Main menu">
+      <a href="funciones.html" data-i18n="nav.features" aria-current="page">Features</a>
+      <a href="lenguajes.html" data-i18n="nav.langs">Languages</a>
+      <a href="descargar.html" data-i18n="nav.download">Download</a>
+      <a href="docentes.html" data-i18n="nav.teachers">Teachers</a>
+      <a href="atajos.html" data-i18n="nav.keys">Shortcuts</a>
+      <a href="novedades.html" data-i18n="nav.news">News</a>
+      <a href="preguntas.html" data-i18n="nav.faq">FAQ</a>
+      <a href="donar.html" data-i18n="nav.donate">Donate</a>
+      <a href="autor.html" data-i18n="nav.author">Author</a>
     </nav>
-    <select class="lang" id="langBtn" aria-label="Idioma / Language">
-      <option value="es">ES</option>
+    <select class="lang" id="langBtn" data-i18n-aria="lang.aria" aria-label="Language">
       <option value="en">EN</option>
+      <option value="es">ES</option>
       <option value="pt">PT</option>
       <option value="fr">FR</option>
     </select>
-    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Descargar</a>
+    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Download</a>
   </div>
 </header>
 <main id="main">
 <section class="page-head" style="border-top:0">
   <div class="wrap">
-    <h1 data-i18n="feat.h1">Funciones</h1>
-    <p class="lede" data-i18n="feat.lede">Todo lo que hace Multipad en la versión 1.9.5.</p>
+    <h1 data-i18n="feat.h1">Features</h1>
+    <p class="lede" data-i18n="feat.lede">Everything Multipad does in version 1.9.6.</p>
   </div>
 </section>
 <section class="page-body">
   <div class="wrap">
-    <div class="features">
+    <div class="features has-shots">
       <div class="feature">
-        <h3 data-i18n="f1t">Hasta cuatro paneles por ventana</h3>
-        <p data-i18n="f1p">Pon dos o cuatro archivos lado a lado o uno encima del otro. Arrastra los divisores para darles el tamaño que quieras (doble clic los empareja), o clona una pestaña para ver el mismo archivo en dos lugares.</p>
+        <figure class="shot"><button type="button" class="zoom" data-full="img/panes-4.webp"><img src="img/panes-4-sm.webp" srcset="img/panes-4-sm.webp 900w, img/panes-4.webp 1800w" sizes="(max-width:960px) 94vw, 650px" width="1200" height="750" data-i18n-alt="alt.p4" alt="Multipad split into four panes side by side with HTML, CSS, JavaScript and Python files" loading="lazy" decoding="async"></button></figure><h3 data-i18n="f1t">Up to four panes per window</h3>
+        <p data-i18n="f1p">Put two or four files side by side or stacked. Drag the dividers to size them (double-click evens them out), or clone a tab to see the same file in two places.</p>
       </div>
       <div class="feature v">
-        <h3 data-i18n="f2t">Una ventana en cada monitor</h3>
-        <p data-i18n="f2p">"Ventana nueva en otra pantalla" abre Multipad directo en tu segundo monitor (Chrome y Edge de escritorio). Cada ventana recuerda sus pestañas y paneles, y puedes ponerle nombre, por ejemplo "Monitor izquierdo".</p>
-      </div>
-      <div class="feature a">
-        <h3 data-i18n="f3t">Pestañas que viajan entre ventanas</h3>
-        <p data-i18n="f3p">Arrastra una pestaña a otra ventana o usa "Enviar a otra ventana…". Si el mismo archivo está abierto en dos ventanas, lo que escribes en una aparece en la otra. Si cierras una ventana, la recuperas con Reabrir ventana cerrada.</p>
+        <figure class="shot"><button type="button" class="zoom" data-full="img/monitors.webp"><img src="img/monitors-sm.webp" srcset="img/monitors-sm.webp 900w, img/monitors.webp 1800w" sizes="(max-width:960px) 94vw, 650px" width="1200" height="750" data-i18n-alt="alt.win" alt="Two Multipad windows at once: a web page in one and Python in the other" loading="lazy" decoding="async"></button></figure><h3 data-i18n="f2t">One window on each monitor</h3>
+        <p data-i18n="f2p">"New window on another screen" opens Multipad straight on your second monitor (desktop Chrome and Edge). Each window remembers its tabs and panes, and you can name it, for example "Left monitor".</p>
       </div>
       <div class="feature">
-        <h3 data-i18n="f4t">Ejecuta y mira el resultado al lado</h3>
-        <p data-i18n="f4p">F5 abre el panel con Vista previa y Consola. Con "En vivo", HTML, CSS y Markdown se actualizan mientras escribes. La vista previa se puede abrir en una ventana aparte y llevar al otro monitor.</p>
+        <figure class="shot"><button type="button" class="zoom" data-full="img/web.webp"><img src="img/web-sm.webp" srcset="img/web-sm.webp 900w, img/web.webp 1800w" sizes="(max-width:960px) 94vw, 650px" width="1200" height="750" data-i18n-alt="alt.web" alt="Multipad with the HTML of a focus timer on the left and its live preview and console on the right" loading="lazy" decoding="async"></button></figure><h3 data-i18n="f4t">Run it and see the result next to your code</h3>
+        <p data-i18n="f4p">F5 opens the panel with Preview and Console. With "Live" on, HTML, CSS and Markdown update as you type. The preview can open in its own window and move to the other monitor.</p>
       </div>
       <div class="feature v">
-        <h3 data-i18n="f5t">Los errores se marcan mientras escribes</h3>
-        <p data-i18n="f5p">Subrayado rojo, un punto en el margen y un contador en la barra de estado; F8 salta al siguiente. Al ejecutar, marca la línea donde falló Python, JavaScript o el compilador de Java, C o C++.</p>
-      </div>
-      <div class="feature a">
-        <h3 data-i18n="f6t">Lo que esperas de un editor</h3>
-        <p data-i18n="f6p">Resaltado para más de 20 lenguajes, buscar y reemplazar con expresiones regulares, ir a línea, selección múltiple, plegado de código, autocompletado, comentar y ordenar líneas, tema claro, oscuro o automático.</p>
+        <figure class="shot"><button type="button" class="zoom" data-full="img/errors.webp"><img src="img/errors-sm.webp" srcset="img/errors-sm.webp 900w, img/errors.webp 1800w" sizes="(max-width:960px) 94vw, 650px" width="1200" height="750" data-i18n-alt="alt.err" alt="JavaScript in Multipad with an error on line 13: red underline, a dot in the margin and the message Unexpected token" loading="lazy" decoding="async"></button></figure><h3 data-i18n="f5t">Errors are marked as you type</h3>
+        <p data-i18n="f5p">A red underline, a dot in the margin and a counter in the status bar; F8 jumps to the next one. When you run, it marks the line where Python, JavaScript or the Java, C or C++ compiler failed.</p>
       </div>
       <div class="feature">
-        <h3 data-i18n="f7t">Pensado también para pantallas táctiles</h3>
-        <p data-i18n="f7p">En tablets y celulares aparece una fila extra de teclas: tabulación, llaves, paréntesis, flechas y deshacer.</p>
+        <h3 data-i18n="f3t">Tabs that travel between windows</h3>
+        <p data-i18n="f3p">Drag a tab to another window or use "Send to another window…". If the same file is open in two windows, what you type in one shows up in the other. Close a window by mistake and get it back with Reopen closed window.</p>
       </div>
       <div class="feature a">
-        <h3 data-i18n="f9t">Carpetas para ordenar tus archivos</h3>
-        <p data-i18n="f9p">Crea carpetas y subcarpetas en Documentos del espacio y mueve archivos arrastrándolos. Guarda una carpeta completa en el disco con todos sus archivos, o descárgala como .zip.</p>
+        <h3 data-i18n="f6t">What you expect from an editor</h3>
+        <p data-i18n="f6p">Highlighting for more than 20 languages, find and replace with regular expressions, go to line, multiple cursors, code folding, autocomplete, comment and sort lines, light, dark or automatic theme.</p>
       </div>
       <div class="feature">
-        <h3 data-i18n="f10t">Modo aula para docentes</h3>
-        <p data-i18n="f10p">Crea ejercicios con código, imágenes, audio y video, compártelos en un solo archivo y revisa las entregas de tus alumnos dentro de Multipad. Se activa en Ajustes.</p>
-        <a class="more" href="docentes.html" data-i18n="f10l">Ver el modo aula</a>
+        <h3 data-i18n="f7t">Built for touch screens too</h3>
+        <p data-i18n="f7p">On tablets and phones an extra row of keys appears: tab, braces, parentheses, arrows and undo.</p>
+      </div>
+      <div class="feature a">
+        <h3 data-i18n="f9t">Folders to organize your files</h3>
+        <p data-i18n="f9p">Create folders and subfolders in Workspace documents and move files by dragging them. Save a whole folder to disk with all its files, or download it as a .zip.</p>
+      </div>
+      <div class="feature">
+        <h3 data-i18n="f10t">Classroom mode for teachers</h3>
+        <p data-i18n="f10p">Build exercises with code, images, audio and video, share them in a single file and review your students' submissions inside Multipad. Turn it on in Settings.</p>
+        <a class="more" href="docentes.html" data-i18n="f10l">See classroom mode</a>
       </div>
       <div class="feature v">
-        <h3 data-i18n="f8t">Funciona sin internet</h3>
-        <p data-i18n="f8p">Una vez instalado, abre sin conexión. Python y SQL necesitan internet solo la primera vez que los usas; Judge0 siempre lo necesita.</p>
+        <h3 data-i18n="f8t">Works offline</h3>
+        <p data-i18n="f8p">Once installed, it opens without a connection. Python and SQL need internet only the first time you use them; Judge0 always does.</p>
       </div>
     </div>
 
-    <h2 style="margin-top:72px" data-i18n="files.title">Dónde se guardan tus archivos</h2>
-    <p class="intro" data-i18n="files.intro">Todo lo que escribes se guarda solo en el almacenamiento del navegador de ese dispositivo. Al guardar con Ctrl+S, depende del navegador:</p>
+    <h2 style="margin-top:72px" data-i18n="files.title">Where your files are saved</h2>
+    <p class="intro" data-i18n="files.intro">Everything you type saves in the browser storage of that device. When you save with Ctrl+S, it depends on the browser:</p>
     <table>
-      <thead><tr><th data-i18n="files.th1">Navegador</th><th data-i18n="files.th2">Guardar (Ctrl+S)</th><th data-i18n="files.th3">Abrir carpeta</th></tr></thead>
+      <thead><tr><th data-i18n="files.th1">Browser</th><th data-i18n="files.th2">Save (Ctrl+S)</th><th data-i18n="files.th3">Open folder</th></tr></thead>
       <tbody>
-        <tr><td data-i18n="files.r1">Chrome o Edge en Windows, Mac, Linux y ChromeOS</td><td data-i18n="files.r1b">Escribe directo en el archivo original</td><td data-i18n="yes">Sí</td></tr>
-        <tr><td data-i18n="files.r2">Chrome en Android</td><td data-i18n="files.r2b">Descarga una copia</td><td data-i18n="no">No</td></tr>
-        <tr><td data-i18n="files.r3">Safari en iPhone y iPad</td><td data-i18n="files.r3b">Compartir, luego Guardar en Archivos</td><td data-i18n="no">No</td></tr>
-        <tr><td>Firefox</td><td data-i18n="files.r2b">Descarga una copia</td><td data-i18n="no">No</td></tr>
+        <tr><td data-i18n="files.r1">Chrome or Edge on Windows, Mac, Linux and ChromeOS</td><td data-i18n="files.r1b">Writes straight to the original file</td><td data-i18n="yes">Yes</td></tr>
+        <tr><td data-i18n="files.r2">Chrome on Android</td><td data-i18n="files.r2b">Downloads a copy</td><td data-i18n="no">No</td></tr>
+        <tr><td data-i18n="files.r3">Safari on iPhone and iPad</td><td data-i18n="files.r3b">Share, then Save to Files</td><td data-i18n="no">No</td></tr>
+        <tr><td>Firefox</td><td data-i18n="files.r2b">Downloads a copy</td><td data-i18n="no">No</td></tr>
       </tbody>
     </table>
-    <p class="note" data-i18n="files.note">Lo que escribes en la tablet no aparece solo en la computadora. Para llevar archivos entre dispositivos, guárdalos en una carpeta sincronizada como OneDrive, Google Drive o iCloud.</p>
+    <p class="note" data-i18n="files.note">What you type on your tablet does not show up on your computer by itself. To move files between devices, save them in a synced folder such as OneDrive, Google Drive or iCloud.</p>
   </div>
 </section>
 <section class="cta-band">
   <div class="wrap">
-    <h2 data-i18n="band.title">Descárgalo gratis para tu computadora, tablet o celular</h2>
-    <a class="btn btn-main" href="descargar.html" data-i18n="band.btn">Ir a descargas</a>
+    <h2 data-i18n="band.title">Download it free for your computer, tablet or phone</h2>
+    <a class="btn btn-main" href="descargar.html" data-i18n="band.btn">Go to downloads</a>
   </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
-    <span data-i18n="foot">Multipad es un producto de Leimbek Web Studio.</span>
-    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacidad</a> <a href="#" id="repoLink" hidden data-i18n="code">Código en GitHub</a></span>
+    <span data-i18n="foot">Multipad is a Leimbek Web Studio product.</span>
+    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacy</a> <a href="#" id="repoLink" hidden data-i18n="code">Code on GitHub</a></span>
   </div>
 </footer>
-<script src="js/site.js?v=20"></script>
+<script src="js/home-i18n.js?v=1"></script>
+<script src="js/es.js?v=1"></script>
+<script src="js/site.js?v=22"></script>
 </body>
 </html>

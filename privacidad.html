@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacidad | Multipad</title>
-<meta name="description" content="Qué datos guarda y envía Multipad, también en el modo aula, y cómo pedir que se borren.">
-<meta property="og:title" content="Privacidad | Multipad">
-<meta property="og:description" content="Qué datos guarda y envía Multipad, también en el modo aula, y cómo pedir que se borren.">
+<title>Privacy | Multipad</title>
+<meta name="description" content="What data Multipad stores and sends, including in classroom mode, and how to ask for it to be deleted.">
+<meta property="og:title" content="Privacy | Multipad">
+<meta property="og:description" content="What data Multipad stores and sends, including in classroom mode, and how to ask for it to be deleted.">
+<meta property="og:image" content="https://multipad.leimbekwebstudio.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
@@ -14,88 +18,91 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=9">
+<link rel="stylesheet" href="css/home.css?v=1">
 </head>
-<body data-title-en="Privacy | Multipad" data-title-pt="Privacidade | Multipad" data-title-fr="Confidentialité | Multipad" data-desc-en="What data Multipad stores and sends, including in classroom mode, and how to ask for it to be deleted." data-desc-pt="Quais dados o Multipad guarda e envia, também no modo sala de aula, e como pedir que sejam apagados." data-desc-fr="Quelles données Multipad conserve et envoie, y compris en mode classe, et comment demander leur suppression.">
-<a class="skip" href="#main" data-i18n="skip">Ir al contenido</a>
+<body data-title-es="Privacidad | Multipad" data-title-en="Privacy | Multipad" data-title-pt="Privacidade | Multipad" data-title-fr="Confidentialité | Multipad" data-desc-es="Qué datos guarda y envía Multipad, también en el modo aula, y cómo pedir que se borren." data-desc-en="What data Multipad stores and sends, including in classroom mode, and how to ask for it to be deleted." data-desc-pt="Quais dados o Multipad guarda e envia, também no modo sala de aula, e como pedir que sejam apagados." data-desc-fr="Quelles données Multipad conserve et envoie, y compris en mode classe, et comment demander leur suppression.">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="logo-mark.svg" alt="" width="30" height="30">Multipad</a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menú</button>
-    <nav class="nav" id="mainNav" aria-label="Principal">
-      <a href="funciones.html" data-i18n="nav.features">Funciones</a>
-      <a href="lenguajes.html" data-i18n="nav.langs">Lenguajes</a>
-      <a href="descargar.html" data-i18n="nav.download">Descargar</a>
-      <a href="docentes.html" data-i18n="nav.teachers">Docentes</a>
-      <a href="atajos.html" data-i18n="nav.keys">Atajos</a>
-      <a href="novedades.html" data-i18n="nav.news">Novedades</a>
-      <a href="preguntas.html" data-i18n="nav.faq">Preguntas</a>
-      <a href="donar.html" data-i18n="nav.donate">Donar</a>
-      <a href="autor.html" data-i18n="nav.author">Autor</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menu</button>
+    <nav class="nav" id="mainNav" data-i18n-aria="nav.aria" aria-label="Main menu">
+      <a href="funciones.html" data-i18n="nav.features">Features</a>
+      <a href="lenguajes.html" data-i18n="nav.langs">Languages</a>
+      <a href="descargar.html" data-i18n="nav.download">Download</a>
+      <a href="docentes.html" data-i18n="nav.teachers">Teachers</a>
+      <a href="atajos.html" data-i18n="nav.keys">Shortcuts</a>
+      <a href="novedades.html" data-i18n="nav.news">News</a>
+      <a href="preguntas.html" data-i18n="nav.faq">FAQ</a>
+      <a href="donar.html" data-i18n="nav.donate">Donate</a>
+      <a href="autor.html" data-i18n="nav.author">Author</a>
     </nav>
-    <select class="lang" id="langBtn" aria-label="Idioma / Language">
-      <option value="es">ES</option>
+    <select class="lang" id="langBtn" data-i18n-aria="lang.aria" aria-label="Language">
       <option value="en">EN</option>
+      <option value="es">ES</option>
       <option value="pt">PT</option>
       <option value="fr">FR</option>
     </select>
-    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Descargar</a>
+    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Download</a>
   </div>
 </header>
 <main id="main">
 <section class="page-head" style="border-top:0">
   <div class="wrap" style="max-width:860px">
-    <h1 data-i18n="priv.h1">Privacidad</h1>
-    <p class="lede" data-i18n="priv.lede">Qué datos guarda y envía Multipad, y cómo pedir que se borren.</p>
+    <h1 data-i18n="priv.h1">Privacy</h1>
+    <p class="lede" data-i18n="priv.lede">What data Multipad stores and sends, and how to ask for it to be deleted.</p>
   </div>
 </section>
 <section class="page-body">
   <div class="wrap" style="max-width:860px">
     <div class="prose">
-      <h2 data-i18n="priv.whoT">Quién es responsable</h2>
-      <p data-i18n="priv.who">Multipad es un producto de Leimbek Web Studio, en Las Vegas, Nevada. Para preguntas sobre tus datos, escribe a este correo:</p>
+      <h2 data-i18n="priv.whoT">Who is responsible</h2>
+      <p data-i18n="priv.who">Multipad is a product of Leimbek Web Studio, in Las Vegas, Nevada. For questions about your data, write to this address:</p>
       <p><a href="mailto:contact@leimbekwebstudio.com">contact@leimbekwebstudio.com</a></p>
-      <h2 data-i18n="priv.useT">Uso normal</h2>
-      <p data-i18n="priv.use">No necesitas una cuenta. Lo que escribes se guarda en el navegador de ese dispositivo y no se nos envía.</p>
-      <h2 data-i18n="priv.runT">Ejecutar código</h2>
-      <p data-i18n="priv.run">Si ejecutas un lenguaje compilado (Java, C++, C# y otros), Multipad envía ese código y los datos de entrada que escribas al servidor Judge0 para ejecutarlo. HTML, CSS, JavaScript, Python y SQL se ejecutan en tu dispositivo.</p>
-      <p data-i18n="priv.cdn">La primera vez que ejecutas Python o SQL, el editor descarga lo necesario desde jsDelivr, un servidor público de archivos, que recibe tu dirección IP.</p>
-      <h2 data-i18n="priv.classT">Modo aula</h2>
-      <p data-i18n="priv.class">Mientras el alumno trabaja, Multipad no envía su nombre ni su entrega. El nombre, el código de alumno y el trabajo se guardan en el navegador de ese dispositivo.</p>
-      <p data-i18n="priv.send">Al pulsar Entregar, Multipad envía esto a su servidor de entregas:</p>
+      <h2 data-i18n="priv.useT">Normal use</h2>
+      <p data-i18n="priv.use">You do not need an account. What you write is stored in the browser of that device and is not sent to us.</p>
+      <h2 data-i18n="priv.runT">Running code</h2>
+      <p data-i18n="priv.run">When you run a compiled language (Java, C++, C# and others), Multipad sends that code and the input you type to the Judge0 server to run it. HTML, CSS, JavaScript, Python and SQL run on your device.</p>
+      <p data-i18n="priv.cdn">The first time you run Python or SQL, the editor downloads what it needs from jsDelivr, a public file server, which receives your IP address.</p>
+      <h2 data-i18n="priv.classT">Classroom mode</h2>
+      <p data-i18n="priv.class">While the student works, Multipad does not send their name or their submission. The name, the student code and the work are stored in the browser of that device.</p>
+      <p data-i18n="priv.send">When the student presses Submit, Multipad sends this to its submission server:</p>
       <ul>
-        <li data-i18n="priv.d1">El nombre y el código o ID de alumno que escribió</li>
-        <li data-i18n="priv.d2">El título y el identificador del ejercicio</li>
-        <li data-i18n="priv.d3">La fecha y la hora</li>
-        <li data-i18n="priv.d4">Un archivo ZIP con el trabajo</li>
+        <li data-i18n="priv.d1">The name and the student code or ID the student typed</li>
+        <li data-i18n="priv.d2">The exercise title and identifier</li>
+        <li data-i18n="priv.d3">The date and time</li>
+        <li data-i18n="priv.d4">A ZIP file with the work</li>
       </ul>
-      <p data-i18n="priv.copy">El alumno también recibe una copia del ZIP en su dispositivo.</p>
-      <h2 data-i18n="priv.recT">Registro de escritura</h2>
-      <p data-i18n="priv.rec">Durante un ejercicio, Multipad anota en el dispositivo cómo se escribe en los archivos del ejercicio: lo que se teclea, se pega y se borra, y en qué momento.</p>
-      <p data-i18n="priv.recNo">Ese registro no va dentro del ZIP y no se envía. Multipad lo borra del dispositivo cuando la entrega se envía o cuando el alumno sale del ejercicio.</p>
-      <h2 data-i18n="priv.storeT">Dónde quedan las entregas</h2>
-      <p data-i18n="priv.store">Las entregas se guardan en Supabase, en un almacén privado sin listado público. Son para el docente que las revisa. Leimbek Web Studio administra el servidor.</p>
-      <h2 data-i18n="priv.delT">Ver, corregir o borrar una entrega</h2>
-      <p data-i18n="priv.del">Las entregas se quedan hasta que se borran. El alumno o el docente puede pedir verla, corregirla o borrarla: escribe a este correo con el nombre, el ejercicio y la fecha.</p>
+      <p data-i18n="priv.copy">The student also gets a copy of the ZIP on their device.</p>
+      <h2 data-i18n="priv.recT">Writing record</h2>
+      <p data-i18n="priv.rec">During an exercise, Multipad notes on the device how the exercise files are written: what is typed, pasted and deleted, and when.</p>
+      <p data-i18n="priv.recNo">That record is not inside the ZIP and is not sent. Multipad erases it from the device once the submission is sent or when the student leaves the exercise.</p>
+      <h2 data-i18n="priv.storeT">Where submissions are stored</h2>
+      <p data-i18n="priv.store">Submissions are stored in Supabase, in a private store that is not publicly listed. They are for the teacher who reviews them. Leimbek Web Studio administers the server.</p>
+      <h2 data-i18n="priv.delT">See, correct or delete a submission</h2>
+      <p data-i18n="priv.del">Submissions stay until they are deleted. The student or the teacher can ask to see, correct or delete one: write to this address with the name, the exercise and the date.</p>
       <p><a href="mailto:contact@leimbekwebstudio.com">contact@leimbekwebstudio.com</a></p>
-      <h2 data-i18n="priv.minorT">Escuelas y menores</h2>
-      <p data-i18n="priv.minor">Docentes: pidan a sus alumnos que escriban solo lo necesario para identificarlos. Un alumno puede usar un código en lugar del nombre completo si el docente está de acuerdo.</p>
-      <h2 data-i18n="priv.donT">Donaciones</h2>
-      <p data-i18n="priv.don">Las donaciones pasan por PayPal. Multipad no recibe el número de la tarjeta.</p>
-      <h2 data-i18n="priv.siteT">Este sitio web</h2>
-      <p data-i18n="priv.host">Hostinger aloja el sitio. Las fuentes se cargan desde Google Fonts, que recibe tu dirección IP.</p>
-      <p data-i18n="priv.cookies">El sitio no usa cookies de publicidad ni de rastreo y no tiene herramientas de analítica. Guarda en tu navegador el idioma que elegiste.</p>
-      <p class="note" data-i18n="priv.date">Última actualización: 30 de diciembre de 2026.</p>
+      <h2 data-i18n="priv.minorT">Schools and minors</h2>
+      <p data-i18n="priv.minor">Teachers: ask your students to type only what you need to identify them. A student may use a code instead of the full name if the teacher agrees.</p>
+      <h2 data-i18n="priv.donT">Donations</h2>
+      <p data-i18n="priv.don">Donations go through PayPal. Multipad does not receive the card number.</p>
+      <h2 data-i18n="priv.siteT">This website</h2>
+      <p data-i18n="priv.host">Hostinger hosts the site. The fonts load from Google Fonts, which receives your IP address.</p>
+      <p data-i18n="priv.cookies">The site uses no advertising or tracking cookies and has no analytics tools. It remembers your chosen language in your browser.</p>
+      <p class="note" data-i18n="priv.date">Last updated December 30, 2026.</p>
     </div>
   </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
-    <span data-i18n="foot">Multipad es un producto de Leimbek Web Studio.</span>
-    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacidad</a> <a href="#" id="repoLink" hidden data-i18n="code">Código en GitHub</a></span>
+    <span data-i18n="foot">Multipad is a Leimbek Web Studio product.</span>
+    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacy</a> <a href="#" id="repoLink" hidden data-i18n="code">Code on GitHub</a></span>
   </div>
 </footer>
-<script src="js/site.js?v=20"></script>
+<script src="js/home-i18n.js?v=1"></script>
+<script src="js/es.js?v=1"></script>
+<script src="js/site.js?v=22"></script>
 </body>
 </html>

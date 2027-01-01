@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Donar | Multipad</title>
-<meta name="description" content="Apoya el desarrollo de Multipad, un editor de código gratuito.">
-<meta property="og:title" content="Donar | Multipad">
-<meta property="og:description" content="Apoya el desarrollo de Multipad, un editor de código gratuito.">
+<title>Donate | Multipad</title>
+<meta name="description" content="Support the development of Multipad, a free code editor.">
+<meta property="og:title" content="Donate | Multipad">
+<meta property="og:description" content="Support the development of Multipad, a free code editor.">
+<meta property="og:image" content="https://multipad.leimbekwebstudio.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
@@ -14,45 +18,46 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=9">
+<link rel="stylesheet" href="css/home.css?v=1">
 </head>
-<body data-title-en="Donate | Multipad" data-title-pt="Doar | Multipad" data-title-fr="Faire un don | Multipad" data-desc-en="Support the development of Multipad, a free code editor." data-desc-pt="Apoie o desenvolvimento do Multipad, um editor de código gratuito." data-desc-fr="Soutiens le développement de Multipad, un éditeur de code gratuit.">
-<a class="skip" href="#main" data-i18n="skip">Ir al contenido</a>
+<body data-title-es="Donar | Multipad" data-title-en="Donate | Multipad" data-title-pt="Doar | Multipad" data-title-fr="Faire un don | Multipad" data-desc-es="Apoya el desarrollo de Multipad, un editor de código gratuito." data-desc-en="Support the development of Multipad, a free code editor." data-desc-pt="Apoie o desenvolvimento do Multipad, um editor de código gratuito." data-desc-fr="Soutiens le développement de Multipad, un éditeur de code gratuit.">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="logo-mark.svg" alt="" width="30" height="30">Multipad</a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menú</button>
-    <nav class="nav" id="mainNav" aria-label="Principal">
-      <a href="funciones.html" data-i18n="nav.features">Funciones</a>
-      <a href="lenguajes.html" data-i18n="nav.langs">Lenguajes</a>
-      <a href="descargar.html" data-i18n="nav.download">Descargar</a>
-      <a href="docentes.html" data-i18n="nav.teachers">Docentes</a>
-      <a href="atajos.html" data-i18n="nav.keys">Atajos</a>
-      <a href="novedades.html" data-i18n="nav.news">Novedades</a>
-      <a href="preguntas.html" data-i18n="nav.faq">Preguntas</a>
-      <a href="donar.html" data-i18n="nav.donate" aria-current="page">Donar</a>
-      <a href="autor.html" data-i18n="nav.author">Autor</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menu</button>
+    <nav class="nav" id="mainNav" data-i18n-aria="nav.aria" aria-label="Main menu">
+      <a href="funciones.html" data-i18n="nav.features">Features</a>
+      <a href="lenguajes.html" data-i18n="nav.langs">Languages</a>
+      <a href="descargar.html" data-i18n="nav.download">Download</a>
+      <a href="docentes.html" data-i18n="nav.teachers">Teachers</a>
+      <a href="atajos.html" data-i18n="nav.keys">Shortcuts</a>
+      <a href="novedades.html" data-i18n="nav.news">News</a>
+      <a href="preguntas.html" data-i18n="nav.faq">FAQ</a>
+      <a href="donar.html" data-i18n="nav.donate" aria-current="page">Donate</a>
+      <a href="autor.html" data-i18n="nav.author">Author</a>
     </nav>
-    <select class="lang" id="langBtn" aria-label="Idioma / Language">
-      <option value="es">ES</option>
+    <select class="lang" id="langBtn" data-i18n-aria="lang.aria" aria-label="Language">
       <option value="en">EN</option>
+      <option value="es">ES</option>
       <option value="pt">PT</option>
       <option value="fr">FR</option>
     </select>
-    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Descargar</a>
+    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Download</a>
   </div>
 </header>
 <main id="main">
 <section class="page-head" style="border-top:0">
   <div class="wrap">
-    <h1 data-i18n="don.h1">Apoya a Multipad</h1>
-    <p class="lede" data-i18n="don.lede">Multipad es gratis y va a seguir siéndolo. Si te sirve y quieres que crezca, puedes hacer una donación de la cantidad que quieras.</p>
+    <h1 data-i18n="don.h1">Support Multipad</h1>
+    <p class="lede" data-i18n="don.lede">Multipad is free and will stay free. If it helps you and you want it to grow, you can donate any amount.</p>
   </div>
 </section>
 <section class="page-body">
   <div class="wrap two">
     <div>
-      <h2 data-i18n="don.howTitle">Elige una cantidad (PayPal)</h2>
+      <h2 data-i18n="don.howTitle">Choose an amount (PayPal)</h2>
       <div class="amounts">
         <a class="amount" href="https://paypal.me/gusleimbek/1USD" target="_blank" rel="noopener">$1 <small>USD</small></a>
         <a class="amount" href="https://paypal.me/gusleimbek/3USD" target="_blank" rel="noopener">$3 <small>USD</small></a>
@@ -60,23 +65,23 @@
         <a class="amount" href="https://paypal.me/gusleimbek/10USD" target="_blank" rel="noopener">$10 <small>USD</small></a>
         <a class="amount" href="https://paypal.me/gusleimbek/25USD" target="_blank" rel="noopener">$25 <small>USD</small></a>
       </div>
-      <a class="btn btn-ghost" style="margin-top:14px" href="https://paypal.me/gusleimbek" target="_blank" rel="noopener" data-i18n="don.other">Otra cantidad</a>
-      <p class="note" data-i18n="don.paypal">Las donaciones se hacen por PayPal. Se abre PayPal en una pestaña nueva para que confirmes la cantidad y el pago.</p>
-      <h2 style="margin-top:56px" data-i18n="don.otherTitle">Otras formas de ayudar</h2>
+      <a class="btn btn-ghost" style="margin-top:14px" href="https://paypal.me/gusleimbek" target="_blank" rel="noopener" data-i18n="don.other">Another amount</a>
+      <p class="note" data-i18n="don.paypal">Donations go through PayPal. PayPal opens in a new tab so you can confirm the amount and the payment.</p>
+      <h2 style="margin-top:56px" data-i18n="don.otherTitle">Other ways to help</h2>
       <ul class="plain">
-        <li data-i18n="don.o1">Comparte Multipad con tus compañeros de clase o de trabajo.</li>
-        <li data-i18n="don.o2">Cuéntanos qué falla o qué te gustaría que hiciera.</li>
-        <li data-i18n="don.o3">Si das clases de programación, úsalo con tus estudiantes.</li>
+        <li data-i18n="don.o1">Share Multipad with your classmates or coworkers.</li>
+        <li data-i18n="don.o2">Tell us what breaks or what you would like it to do.</li>
+        <li data-i18n="don.o3">If you teach programming, use it with your students.</li>
       </ul>
     </div>
     <div>
-      <h2 data-i18n="don.whatTitle">En qué se usan las donaciones</h2>
+      <h2 data-i18n="don.whatTitle">What donations pay for</h2>
       <table>
         <tbody>
-          <tr><td data-i18n="don.c1">Dominio y hosting del sitio y de la app</td></tr>
-          <tr><td data-i18n="don.c2">Firma de código, para que Windows y Mac instalen Multipad sin avisos de seguridad</td></tr>
-          <tr><td data-i18n="don.c3">Cuenta de desarrollador de Apple, necesaria para publicar la versión de Mac</td></tr>
-          <tr><td data-i18n="don.c4">Tiempo para nuevas funciones y corregir errores</td></tr>
+          <tr><td data-i18n="don.c1">Domain and hosting for the site and the app</td></tr>
+          <tr><td data-i18n="don.c2">Code signing, so Windows and Mac install Multipad without security warnings</td></tr>
+          <tr><td data-i18n="don.c3">An Apple developer account, required to publish the Mac version</td></tr>
+          <tr><td data-i18n="don.c4">Time for new features and bug fixes</td></tr>
         </tbody>
       </table>
     </div>
@@ -86,10 +91,12 @@
 </main>
 <footer>
   <div class="wrap">
-    <span data-i18n="foot">Multipad es un producto de Leimbek Web Studio.</span>
-    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacidad</a> <a href="#" id="repoLink" hidden data-i18n="code">Código en GitHub</a></span>
+    <span data-i18n="foot">Multipad is a Leimbek Web Studio product.</span>
+    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacy</a> <a href="#" id="repoLink" hidden data-i18n="code">Code on GitHub</a></span>
   </div>
 </footer>
-<script src="js/site.js?v=20"></script>
+<script src="js/home-i18n.js?v=1"></script>
+<script src="js/es.js?v=1"></script>
+<script src="js/site.js?v=22"></script>
 </body>
 </html>

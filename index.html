@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Multipad: editor de código con varias ventanas y paneles</title>
-<meta name="description" content="Editor de código gratuito al estilo de Notepad++ para computadora, tablet y celular. Divide cada ventana en paneles, usa dos monitores y ejecuta HTML, JavaScript, Python y SQL.">
-<meta property="og:title" content="Multipad: editor de código con varias ventanas y paneles">
-<meta property="og:description" content="Editor de código gratuito al estilo de Notepad++ para computadora, tablet y celular. Divide cada ventana en paneles, usa dos monitores y ejecuta HTML, JavaScript, Python y SQL.">
+<title>Multipad: a code editor with multiple windows and panes</title>
+<meta name="description" content="Free Notepad++-style code editor for computer, tablet and phone. Split each window into panes, use two monitors and run HTML, JavaScript, Python and SQL.">
+<meta property="og:title" content="Multipad: a code editor with multiple windows and panes">
+<meta property="og:description" content="Free Notepad++-style code editor for computer, tablet and phone. Split each window into panes, use two monitors and run HTML, JavaScript, Python and SQL.">
+<meta property="og:image" content="https://multipad.leimbekwebstudio.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
@@ -14,118 +18,231 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=9">
+<link rel="stylesheet" href="css/home.css?v=1">
+<link rel="canonical" href="https://multipad.leimbekwebstudio.com/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Multipad", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux, Android, iOS", "softwareVersion": "1.9.6", "url": "https://multipad.leimbekwebstudio.com/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Leimbek Web Studio", "url": "https://leimbekwebstudio.com/"}}</script>
 </head>
-<body data-title-en="Multipad: a code editor with multiple windows and panes" data-title-pt="Multipad: editor de código com várias janelas e painéis" data-title-fr="Multipad : éditeur de code avec plusieurs fenêtres et volets" data-desc-en="Free Notepad++-style code editor for computer, tablet and phone. Split each window into panes, use two monitors and run HTML, JavaScript, Python and SQL." data-desc-pt="Editor de código gratuito no estilo do Notepad++ para computador, tablet e celular. Divida cada janela em painéis, use dois monitores e execute HTML, JavaScript, Python e SQL." data-desc-fr="Éditeur de code gratuit dans le style de Notepad++ pour ordinateur, tablette et téléphone. Divise chaque fenêtre en volets, utilise deux écrans et exécute HTML, JavaScript, Python et SQL.">
-<a class="skip" href="#main" data-i18n="skip">Ir al contenido</a>
+<body data-title-es="Multipad: editor de código con varias ventanas y paneles" data-title-en="Multipad: a code editor with multiple windows and panes" data-title-pt="Multipad: editor de código com várias janelas e painéis" data-title-fr="Multipad : éditeur de code avec plusieurs fenêtres et volets" data-desc-es="Editor de código gratuito al estilo de Notepad++ para computadora, tablet y celular. Divide cada ventana en paneles, usa dos monitores y ejecuta HTML, JavaScript, Python y SQL." data-desc-en="Free Notepad++-style code editor for computer, tablet and phone. Split each window into panes, use two monitors and run HTML, JavaScript, Python and SQL." data-desc-pt="Editor de código gratuito no estilo do Notepad++ para computador, tablet e celular. Divida cada janela em painéis, use dois monitores e execute HTML, JavaScript, Python e SQL." data-desc-fr="Éditeur de code gratuit dans le style de Notepad++ pour ordinateur, tablette et téléphone. Divise chaque fenêtre en volets, utilise deux écrans et exécute HTML, JavaScript, Python et SQL.">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="logo-mark.svg" alt="" width="30" height="30">Multipad</a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menú</button>
-    <nav class="nav" id="mainNav" aria-label="Principal">
-      <a href="funciones.html" data-i18n="nav.features">Funciones</a>
-      <a href="lenguajes.html" data-i18n="nav.langs">Lenguajes</a>
-      <a href="descargar.html" data-i18n="nav.download">Descargar</a>
-      <a href="docentes.html" data-i18n="nav.teachers">Docentes</a>
-      <a href="atajos.html" data-i18n="nav.keys">Atajos</a>
-      <a href="novedades.html" data-i18n="nav.news">Novedades</a>
-      <a href="preguntas.html" data-i18n="nav.faq">Preguntas</a>
-      <a href="donar.html" data-i18n="nav.donate">Donar</a>
-      <a href="autor.html" data-i18n="nav.author">Autor</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n="menu">Menu</button>
+    <nav class="nav" id="mainNav" data-i18n-aria="nav.aria" aria-label="Main menu">
+      <a href="funciones.html" data-i18n="nav.features">Features</a>
+      <a href="lenguajes.html" data-i18n="nav.langs">Languages</a>
+      <a href="descargar.html" data-i18n="nav.download">Download</a>
+      <a href="docentes.html" data-i18n="nav.teachers">Teachers</a>
+      <a href="atajos.html" data-i18n="nav.keys">Shortcuts</a>
+      <a href="novedades.html" data-i18n="nav.news">News</a>
+      <a href="preguntas.html" data-i18n="nav.faq">FAQ</a>
+      <a href="donar.html" data-i18n="nav.donate">Donate</a>
+      <a href="autor.html" data-i18n="nav.author">Author</a>
     </nav>
-    <select class="lang" id="langBtn" aria-label="Idioma / Language">
-      <option value="es">ES</option>
+    <select class="lang" id="langBtn" data-i18n-aria="lang.aria" aria-label="Language">
       <option value="en">EN</option>
+      <option value="es">ES</option>
       <option value="pt">PT</option>
       <option value="fr">FR</option>
     </select>
-    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Descargar</a>
+    <a class="btn btn-main" href="descargar.html" data-i18n="cta.download">Download</a>
   </div>
 </header>
 <main id="main">
-<section class="hero" style="border-top:0">
+<section class="hx">
   <div class="wrap">
-    <div>
-      <h1 data-i18n="home.h1">Escribe código en varias ventanas a la vez, en cualquier dispositivo</h1>
-      <p class="lede" data-i18n="home.lede">Multipad es un editor de código gratuito al estilo de Notepad++. Divide cada ventana hasta en cuatro paneles, abre otra ventana en tu segundo monitor y ejecuta HTML, JavaScript, Python y SQL sin salir del editor.</p>
-      <div class="ctas">
-        <a class="btn btn-main" href="descargar.html" data-i18n="home.dl">Descargar Multipad</a>
-        <a class="btn btn-ghost app-link" href="#" data-i18n="home.open">Usarlo en el navegador</a>
-      </div>
-      <p class="fine" data-i18n="home.fine">Versión 1.9.5. Gratis, sin crear cuenta, en español, inglés, portugués o francés.</p>
-    </div>
-    <div>
-      <div class="stack">
-        <div class="ghost-win g1" aria-hidden="true"><span class="ghost-label" data-i18n="demo.win3">Ventana 3</span></div>
-        <div class="ghost-win g2" aria-hidden="true"><span class="ghost-label" data-i18n="demo.win2">Ventana 2, monitor derecho</span></div>
-        <div class="win" role="group" aria-label="Demo de Multipad">
-          <div class="titlebar"><img src="logo-mark.svg" alt="">Multipad<span class="wname" data-i18n="demo.win1">Ventana 1</span></div>
-          <div class="toolbar">
-            <button class="run" id="runBtn" type="button"><span aria-hidden="true">▶</span> <span data-i18n="demo.run">Ejecutar</span></button>
-            <label class="live"><input type="checkbox" id="liveChk" checked> <span data-i18n="demo.live">En vivo</span></label>
-            <span class="langtag">HTML</span>
-          </div>
-          <div class="panes">
-            <div class="pane">
-              <div class="tab">index.html</div>
-              <label class="skip" for="code" data-i18n="demo.codeLabel">Código HTML de la demo</label>
-              <textarea class="code" id="code" spellcheck="false"></textarea>
-            </div>
-            <div class="divider" aria-hidden="true"></div>
-            <div class="pane">
-              <div class="tab prev" data-i18n="demo.preview">Vista previa</div>
-              <iframe class="preview" id="preview" title="Vista previa" sandbox="allow-scripts"></iframe>
-            </div>
-          </div>
-          <div class="statusbar"><span id="pos">Ln 1, Col 1</span><span>UTF-8</span><span>LF</span><span class="hide-sm" data-i18n="demo.panes2">2 paneles</span></div>
+    <div class="hx-head">
+      <h1 data-i18n="hm.h1">Several windows of code at once, on any device</h1>
+      <div>
+        <p class="lede" data-i18n="hm.lede">Multipad is a free code editor. Split each window into up to four panes, open another on your second monitor, and run HTML, JavaScript, Python and SQL without leaving it.</p>
+        <div class="ctas">
+          <a class="btn btn-main os-dl" href="descargar.html" data-i18n="home.dl">Download Multipad</a>
+          <a class="btn btn-ghost app-link" href="https://multipad.leimbekwebstudio.com/app/" data-i18n="home.open" rel="noopener">Use it in the browser</a>
         </div>
+        <p class="fine" data-i18n="home.fine">Version 1.9.6. Free, no account needed, in English, Spanish, Portuguese or French.</p>
       </div>
-      <p class="demo-note" data-i18n="demo.note">Edita el código: la vista previa cambia mientras escribes. Así funciona el panel de ejecución en la app.</p>
+    </div>
+    <p class="hint" data-i18n="hm.hint">These are three Multipad windows. Click one to bring it to the front.</p>
+    <div class="deck" id="deck">
+      <figure class="sheet" data-pos="2" style="--c:#ffb020;--t:#121a3a">
+        <button type="button" class="strip" aria-pressed="false"><span data-i18n="hm.w3">SQL with result tables</span></button>
+        <button type="button" class="zoom" data-full="img/sql.webp"><img src="img/sql-sm.webp" srcset="img/sql-sm.webp 900w, img/sql.webp 1800w" sizes="(max-width:1228px) 94vw, 1130px" width="1200" height="750" data-i18n-alt="alt.sql" alt="SQL query about books in Multipad, with two result tables in the panel next to the code" decoding="async"></button>
+      </figure>
+      <figure class="sheet" data-pos="1" style="--c:#6a3cf5;--t:#fff">
+        <button type="button" class="strip" aria-pressed="false"><span data-i18n="hm.w2">Python with console</span></button>
+        <button type="button" class="zoom" data-full="img/python.webp"><img src="img/python-sm.webp" srcset="img/python-sm.webp 900w, img/python.webp 1800w" sizes="(max-width:1228px) 94vw, 1130px" width="1200" height="750" data-i18n-alt="alt.py" alt="Python program in Multipad that averages student grades, with the resulting table in the console" decoding="async"></button>
+      </figure>
+      <figure class="sheet" data-pos="0" style="--c:#1f5bef;--t:#fff">
+        <button type="button" class="strip" aria-pressed="true"><span data-i18n="hm.w1">Web page with live preview</span></button>
+        <button type="button" class="zoom" data-full="img/web.webp"><img src="img/web-sm.webp" srcset="img/web-sm.webp 900w, img/web.webp 1800w" sizes="(max-width:1228px) 94vw, 1130px" width="1200" height="750" data-i18n-alt="alt.web" alt="Multipad with the HTML of a focus timer on the left and its live preview and console on the right" fetchpriority="high" decoding="async"></button>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="white">
+  <div class="wrap">
+    <div class="split-head">
+      <div><h2 data-i18n="hm.layT">Split one window into up to four panes</h2><p class="intro" data-i18n="hm.layP">Place files side by side or stacked and drag the dividers to size them. Clone a tab to see the same file in two places.</p></div>
+      <div class="pick" id="layPick" role="group">
+        <button type="button" data-show="1" aria-pressed="false"><svg viewBox="0 0 48 30" aria-hidden="true"><rect x="1" y="1" width="46" height="28" rx="3"/></svg><span data-i18n="hm.lay1">One pane</span></button>
+        <button type="button" data-show="2" aria-pressed="false"><svg viewBox="0 0 48 30" aria-hidden="true"><rect x="1" y="1" width="46" height="28" rx="3"/><path d="M24 1v28"/></svg><span data-i18n="hm.lay2">Two panes</span></button>
+        <button type="button" data-show="4" aria-pressed="true"><svg viewBox="0 0 48 30" aria-hidden="true"><rect x="1" y="1" width="46" height="28" rx="3"/><path d="M12.5 1v28M24 1v28M35.5 1v28"/></svg><span data-i18n="hm.lay4">Four panes</span></button>
+      </div>
+    </div>
+    <div class="views" id="layViews">
+      <figure data-view="1" hidden><button type="button" class="zoom" data-full="img/panes-1.webp"><img src="img/panes-1-sm.webp" srcset="img/panes-1-sm.webp 900w, img/panes-1.webp 1800w" sizes="(max-width:960px) 94vw, 1130px" width="1200" height="750" data-i18n-alt="alt.p1" alt="Multipad with a single pane showing app.js, the script of a focus timer" loading="lazy" decoding="async"></button><figcaption data-i18n="hm.lay1p">Give one file the whole window.</figcaption></figure>
+      <figure data-view="2" hidden><button type="button" class="zoom" data-full="img/panes-2.webp"><img src="img/panes-2-sm.webp" srcset="img/panes-2-sm.webp 900w, img/panes-2.webp 1800w" sizes="(max-width:960px) 94vw, 1130px" width="1200" height="750" data-i18n-alt="alt.p2" alt="Multipad split into two panes, index.html on the left and styles.css on the right" loading="lazy" decoding="async"></button><figcaption data-i18n="hm.lay2p">Keep two files in view, such as a page and its stylesheet.</figcaption></figure>
+      <figure data-view="4"><button type="button" class="zoom" data-full="img/panes-4.webp"><img src="img/panes-4-sm.webp" srcset="img/panes-4-sm.webp 900w, img/panes-4.webp 1800w" sizes="(max-width:960px) 94vw, 1130px" width="1200" height="750" data-i18n-alt="alt.p4" alt="Multipad split into four panes side by side with HTML, CSS, JavaScript and Python files" loading="lazy" decoding="async"></button><figcaption data-i18n="hm.lay4p">Follow four files at once without switching tabs.</figcaption></figure>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2 data-i18n="home.whyTitle">Lo que hace distinto a Multipad</h2>
-    <p class="intro" data-i18n="home.whyIntro">La idea viene de Notepad++, pensada para quien trabaja con más de una pantalla o cambia de dispositivo durante el día.</p>
-    <div class="features">
-      <div class="feature">
-        <h3 data-i18n="home.h1t">Paneles y ventanas</h3>
-        <p data-i18n="home.h1p">Hasta cuatro paneles por ventana y una ventana en cada monitor. Arrastra pestañas de una ventana a otra.</p>
-        <a class="more" href="funciones.html" data-i18n="home.h1l">Ver todas las funciones</a>
+    <h2 data-i18n="hm.runT">Run your code and see the result beside it</h2>
+    <p class="intro" data-i18n="hm.runP">Press F5 to open Preview and Console next to your code.</p>
+    <div class="runner">
+      <div class="steps" id="runPick">
+        <button type="button" data-show="web" aria-pressed="true"><strong data-i18n="hm.web">Web pages</strong><span data-i18n="hm.webP">With Live on, HTML and CSS update as you type. The preview can open in its own window and move to your other monitor.</span></button>
+        <button type="button" data-show="py" aria-pressed="false"><strong>Python</strong><span data-i18n="hm.pyP">Python runs in your browser, and input() reads from the stdin box. The first use downloads about 12 MB.</span></button>
+        <button type="button" data-show="sql" aria-pressed="false"><strong>SQL</strong><span data-i18n="hm.sqlP">Your query runs in SQLite inside the browser, and the result tables appear in the panel.</span></button>
+        <button type="button" data-show="err" aria-pressed="false"><strong data-i18n="hm.err">Errors as you type</strong><span data-i18n="hm.errP">A red underline, a dot in the margin and a counter in the status bar mark each error. F8 jumps to the next one.</span></button>
       </div>
-      <div class="feature v">
-        <h3 data-i18n="home.h2t">Ejecuta tu código</h3>
-        <p data-i18n="home.h2p">HTML, JavaScript, Python y SQL corren en tu navegador. Java, C++ y otros lenguajes compilados se ejecutan en un servidor Judge0.</p>
-        <a class="more" href="lenguajes.html" data-i18n="home.h2l">Ver los lenguajes</a>
-      </div>
-      <div class="feature a">
-        <h3 data-i18n="home.h3t">Instálalo donde trabajes</h3>
-        <p data-i18n="home.h3p">Windows, Mac, Linux, Android, iPhone y iPad. Una vez instalado abre sin internet.</p>
-        <a class="more" href="descargar.html" data-i18n="home.h3l">Ir a descargas</a>
-      </div>
-      <div class="feature">
-        <h3 data-i18n="home.h4t">Atajos de Notepad++</h3>
-        <p data-i18n="home.h4p">F5 para ejecutar, Ctrl+\ para dividir el panel, Alt+M para mover una pestaña. Si vienes de Notepad++, ya sabes usarlo.</p>
-        <a class="more" href="atajos.html" data-i18n="home.h4l">Ver los atajos</a>
+      <div class="views" id="runViews">
+        <figure data-view="web"><button type="button" class="zoom" data-full="img/web.webp"><img src="img/web-sm.webp" srcset="img/web-sm.webp 900w, img/web.webp 1800w" sizes="(max-width:960px) 94vw, 740px" width="1200" height="750" data-i18n-alt="alt.web" alt="Multipad with the HTML of a focus timer on the left and its live preview and console on the right" loading="lazy" decoding="async"></button></figure>
+        <figure data-view="py" hidden><button type="button" class="zoom" data-full="img/python.webp"><img src="img/python-sm.webp" srcset="img/python-sm.webp 900w, img/python.webp 1800w" sizes="(max-width:960px) 94vw, 740px" width="1200" height="750" data-i18n-alt="alt.py" alt="Python program in Multipad that averages student grades, with the resulting table in the console" loading="lazy" decoding="async"></button></figure>
+        <figure data-view="sql" hidden><button type="button" class="zoom" data-full="img/sql.webp"><img src="img/sql-sm.webp" srcset="img/sql-sm.webp 900w, img/sql.webp 1800w" sizes="(max-width:960px) 94vw, 740px" width="1200" height="750" data-i18n-alt="alt.sql" alt="SQL query about books in Multipad, with two result tables in the panel next to the code" loading="lazy" decoding="async"></button></figure>
+        <figure data-view="err" hidden><button type="button" class="zoom" data-full="img/errors.webp"><img src="img/errors-sm.webp" srcset="img/errors-sm.webp 900w, img/errors.webp 1800w" sizes="(max-width:960px) 94vw, 740px" width="1200" height="750" data-i18n-alt="alt.err" alt="JavaScript in Multipad with an error on line 13: red underline, a dot in the margin and the message Unexpected token" loading="lazy" decoding="async"></button></figure>
       </div>
     </div>
   </div>
 </section>
+
+<section class="ink" id="try">
+  <div class="wrap">
+    <h2 data-i18n="hm.tryT">Edit this code and watch the page change</h2>
+    <p class="intro" data-i18n="hm.tryP">Change the HTML, CSS or JavaScript. With Live on, the preview updates as you type. With Live off, press Run.</p>
+    <div class="win">
+      <div class="toolbar">
+        <div class="tabs3" id="tryTabs">
+          <button type="button" data-file="html" aria-pressed="true">index.html</button>
+          <button type="button" data-file="css" aria-pressed="false">styles.css</button>
+          <button type="button" data-file="js" aria-pressed="false">app.js</button>
+        </div>
+        <label class="live"><input type="checkbox" id="liveChk" checked> <span data-i18n="demo.live">Live</span></label>
+        <button class="quiet" id="resetBtn" type="button" data-i18n="hm.reset">Reset</button>
+        <button class="run" id="runBtn" type="button"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg> <span data-i18n="demo.run">Run</span></button>
+      </div>
+      <div class="panes">
+        <div class="pane edit">
+          <pre class="hl" id="hl" aria-hidden="true"></pre>
+          <textarea class="code" id="code" spellcheck="false" autocomplete="off" autocapitalize="off" data-i18n-aria="hm.codeL" aria-label="Code to edit" aria-describedby="escTip"></textarea>
+        </div>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="pane">
+          <iframe class="preview" id="preview" title="Preview" data-i18n-title="demo.preview" sandbox="allow-scripts"></iframe>
+        </div>
+      </div>
+      <div class="statusbar"><span id="pos">Ln 1, Col 1</span><span>UTF-8</span><span id="kind">HTML</span><span id="escTip" class="tip" data-i18n="hm.esc">Press Esc, then Tab, to leave the code</span></div>
+    </div>
+    <a class="btn btn-amber app-link" href="https://multipad.leimbekwebstudio.com/app/" rel="noopener" data-i18n="hm.full">Open the full editor</a>
+  </div>
+</section>
+
+<section class="white">
+  <div class="wrap">
+    <h2 data-i18n="hm.thT">Work in a light or dark theme</h2>
+    <p class="intro" data-i18n="hm.thP">Drag the handle to compare them. Multipad can also follow the theme of your system.</p>
+    <div class="cmp" id="cmp" style="--x:50%">
+      <img src="img/web-light-sm.webp" srcset="img/web-light-sm.webp 900w, img/web-light.webp 1800w" sizes="(max-width:960px) 94vw, 1130px" width="1200" height="750" data-i18n-alt="alt.light" alt="The same Multipad window in the light theme" loading="lazy" decoding="async">
+      <div class="cmp-top"><img src="img/web-sm.webp" srcset="img/web-sm.webp 900w, img/web.webp 1800w" sizes="(max-width:960px) 94vw, 1130px" width="1200" height="750" alt="" loading="lazy" decoding="async"></div>
+      <span class="cmp-l" data-i18n="hm.dark">Dark</span><span class="cmp-r" data-i18n="hm.light">Light</span>
+      <input type="range" id="cmpR" min="0" max="100" value="50" data-i18n-aria="hm.thA" aria-label="Compare the dark and light themes">
+      <i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i>
+    </div>
+  </div>
+</section>
+
+<section class="amber">
+  <div class="wrap">
+    <h2 data-i18n="hm.devT">The same editor on computer, tablet and phone</h2>
+    <p class="intro" data-i18n="hm.devP">Your work stays on each device. To move files between them, use a synced folder such as OneDrive, Google Drive or iCloud.</p>
+    <div class="devices">
+      <figure class="dv d1"><div class="bezel"><button type="button" class="zoom" data-full="img/web-light.webp"><img src="img/web-light-sm.webp" srcset="img/web-light-sm.webp 900w, img/web-light.webp 1800w" sizes="(max-width:960px) 94vw, 650px" width="1200" height="750" data-i18n-alt="alt.light" alt="The same Multipad window in the light theme" loading="lazy" decoding="async"></button></div><figcaption><strong data-i18n="hm.d1">Computer</strong><span data-i18n="hm.d1p">In desktop Chrome or Edge, open a window straight on your second monitor.</span></figcaption></figure>
+      <figure class="dv d2"><div class="bezel"><button type="button" class="zoom" data-full="img/tablet.webp"><img src="img/tablet-sm.webp" srcset="img/tablet-sm.webp 700w, img/tablet.webp 1400w" sizes="(max-width:960px) 64vw, 350px" width="1400" height="1012" data-i18n-alt="alt.tablet" alt="Multipad on a tablet, with the extra row of keys under the code" loading="lazy" decoding="async"></button></div><figcaption><strong data-i18n="hm.d2">Tablet</strong><span data-i18n="hm.d2p">An extra row of keys gives you tab, braces, parentheses, arrows and undo.</span></figcaption></figure>
+      <figure class="dv d3"><div class="bezel"><button type="button" class="zoom" data-full="img/phone.webp"><img src="img/phone-sm.webp" srcset="img/phone-sm.webp 390w, img/phone.webp 780w" sizes="(max-width:960px) 30vw, 150px" width="780" height="1560" data-i18n-alt="alt.phone" alt="Multipad on a phone, with the code above and the preview below" loading="lazy" decoding="async"></button></div><figcaption><strong data-i18n="hm.d3">Phone</strong><span data-i18n="hm.d3p">Install it from the browser. After that it opens without internet.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="white">
+  <div class="wrap langs">
+    <div>
+      <h2 data-i18n="hm.lgT">Where each language runs</h2>
+      <p class="intro" data-i18n="hm.lgP">Multipad picks the language from the file extension and highlights more than 20.</p>
+      <a class="more" href="lenguajes.html" data-i18n="home.h2l">See the languages</a>
+    </div>
+    <dl>
+      <dt data-i18n="browser">Your browser</dt><dd>HTML, CSS, JavaScript, Python, SQL, Markdown, SVG, JSON</dd>
+      <dt data-i18n="server">Judge0 server</dt><dd>Java, C, C++, C#, Kotlin, Go, Rust, Ruby, PHP, Bash, TypeScript</dd>
+      <dt data-i18n="editOnly">Editing only</dt><dd>XML, YAML, PowerShell</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="violet">
+  <div class="wrap teach">
+    <div>
+      <h2 data-i18n="hm.tchT">Classroom mode for teachers</h2>
+      <p class="intro" data-i18n="hm.tchP">Build an exercise with code, images, audio and video, and share it as one .mpaula file. Students submit from Multipad and you review their work there.</p>
+      <a class="btn btn-white" href="docentes.html" data-i18n="f10l">See classroom mode</a>
+    </div>
+    <figure><button type="button" class="zoom" data-full="img/classroom.webp"><img src="img/classroom-sm.webp" srcset="img/classroom-sm.webp 900w, img/classroom.webp 1800w" sizes="(max-width:960px) 94vw, 650px" width="1200" height="750" data-i18n-alt="alt.class" alt="Create exercise screen in classroom mode, with the title, the instructions and the files for the student" loading="lazy" decoding="async"></button></figure>
+  </div>
+</section>
+
+<section class="white">
+  <div class="wrap teach flip">
+    <figure><button type="button" class="zoom" data-full="img/shortcuts.webp"><img src="img/shortcuts-sm.webp" srcset="img/shortcuts-sm.webp 900w, img/shortcuts.webp 1800w" sizes="(max-width:960px) 94vw, 650px" width="1200" height="750" data-i18n-alt="alt.keys" alt="Keyboard shortcuts window in Multipad" loading="lazy" decoding="async"></button></figure>
+    <div>
+      <h2 data-i18n="home.h4t">Notepad++ shortcuts</h2>
+      <p class="intro" data-i18n="home.h4p">F5 to run, Ctrl+\ to split the pane, Alt+M to move a tab. If you come from Notepad++, you already know how to use it.</p>
+      <a class="more" href="atajos.html" data-i18n="home.h4l">See the shortcuts</a><br>
+      <a class="more" href="funciones.html" data-i18n="home.h1l">See all features</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap faq">
+    <div><h2 data-i18n="faq.h1">Frequently asked questions</h2><a class="more" href="preguntas.html" data-i18n="hm.faqL">See all questions</a></div>
+    <div>
+      <details><summary data-i18n="q1">How much does it cost?</summary><p data-i18n="a1">Nothing. Multipad is free and you don’t need an account.</p></details>
+      <details><summary data-i18n="q4">Does my code leave my computer?</summary><p data-i18n="a4">Only when you run a compiled language (Java, C++, C# and others), because that code is sent to the Judge0 server. HTML, CSS, JavaScript, Python and SQL run inside your device. In classroom mode, pressing Submit sends the work to the submission server.</p></details>
+      <details><summary data-i18n="q6">Does it work offline?</summary><p data-i18n="a6">Yes, once installed. Python and SQL need internet the first time you use them, and compiled languages always do, because they run on Judge0.</p></details>
+      <details><summary data-i18n="q3">Where are my files saved?</summary><p data-i18n="a3">Your work saves in the browser storage of that device. When you save with Ctrl+S, desktop Chrome and Edge write straight to the original file; on Android, Firefox and iPhone a copy downloads.</p></details>
+    </div>
+  </div>
+</section>
+
 <section class="cta-band">
   <div class="wrap">
-    <h2 data-i18n="band.title">Descárgalo gratis para tu computadora, tablet o celular</h2>
-    <a class="btn btn-main" href="descargar.html" data-i18n="band.btn">Ir a descargas</a>
+    <div><h2 data-i18n="band.title">Download it free for your computer, tablet or phone</h2><p data-i18n="hm.endP">Installers for Windows, Mac, Linux and Android. On iPhone and iPad, add it from Safari.</p></div>
+    <a class="btn btn-main" href="descargar.html" data-i18n="band.btn">Go to downloads</a>
   </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
-    <span data-i18n="foot">Multipad es un producto de Leimbek Web Studio.</span>
-    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacidad</a> <a href="#" id="repoLink" hidden data-i18n="code">Código en GitHub</a></span>
+    <span data-i18n="foot">Multipad is a Leimbek Web Studio product.</span>
+    <span><a href="privacidad.html" data-i18n="foot.privacy">Privacy</a> <a href="#" id="repoLink" hidden data-i18n="code">Code on GitHub</a></span>
   </div>
 </footer>
-<script src="js/site.js?v=20"></script>
+<script src="js/home-i18n.js?v=1"></script>
+<script src="js/es.js?v=1"></script>
+<script src="js/site.js?v=22"></script>
+<script src="js/home.js?v=1"></script>
 </body>
 </html>
